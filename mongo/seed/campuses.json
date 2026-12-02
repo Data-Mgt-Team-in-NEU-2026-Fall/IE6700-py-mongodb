@@ -1,0 +1,77 @@
+[
+  {
+    "_id": 1,
+    "campusName": "Main Campus",
+    "emailDomain": "example.edu",
+    "address": "4000 University Way NE",
+    "city": "Seattle",
+    "state": "WA",
+    "zipCode": "98105",
+    "longitude": {
+      "$numberDecimal": "-122.305000"
+    },
+    "latitude": {
+      "$numberDecimal": "47.655000"
+    }
+  },
+  {
+    "_id": 2,
+    "campusName": "North Campus",
+    "emailDomain": "example.edu",
+    "address": "1000 N 45th St",
+    "city": "Seattle",
+    "state": "WA",
+    "zipCode": "98103",
+    "longitude": {
+      "$numberDecimal": "-122.333000"
+    },
+    "latitude": {
+      "$numberDecimal": "47.661000"
+    }
+  },
+  {
+    "_id": 3,
+    "campusName": "South Campus",
+    "emailDomain": "example.edu",
+    "address": "6000 Rainier Ave S",
+    "city": "Seattle",
+    "state": "WA",
+    "zipCode": "98118",
+    "longitude": {
+      "$numberDecimal": "-122.285000"
+    },
+    "latitude": {
+      "$numberDecimal": "47.545000"
+    }
+  },
+  {
+    "_id": 4,
+    "campusName": "East Campus",
+    "emailDomain": "example.edu",
+    "address": "1200 Bellevue Way NE",
+    "city": "Bellevue",
+    "state": "WA",
+    "zipCode": "98004",
+    "longitude": {
+      "$numberDecimal": "-122.190000"
+    },
+    "latitude": {
+      "$numberDecimal": "47.619000"
+    }
+  },
+  {
+    "_id": 5,
+    "campusName": "West Campus",
+    "emailDomain": "example.edu",
+    "address": "800 Alki Ave SW",
+    "city": "Seattle",
+    "state": "WA",
+    "zipCode": "98116",
+    "longitude": {
+      "$numberDecimal": "-122.410000"
+    },
+    "latitude": {
+      "$numberDecimal": "47.579000"
+    }
+  }
+]

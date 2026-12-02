@@ -1,0 +1,25 @@
+{
+  "database": "seattle_marketplace",
+  "collections": {
+    "campuses": 5,
+    "roles": 5,
+    "users": 30,
+    "categories": 10,
+    "items": 40,
+    "saved_items": 72,
+    "addresses": 10,
+    "pickup_points": 28,
+    "purchase_requests": 43,
+    "orders": 29,
+    "conversations": 59,
+    "messages": 326,
+    "reviews": 33,
+    "reports": 30
+  },
+  "embedded": {
+    "users.roles": 45,
+    "items.photos": 80,
+    "items.tags": 53,
+    "conversations.participants": 155
+  }
+}

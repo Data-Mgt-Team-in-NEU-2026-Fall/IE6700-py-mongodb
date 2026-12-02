@@ -1,0 +1,16 @@
+# Keep credentials, local environments and VCS data out of the build context.
+.env
+.env.*
+!.env.example
+.venv/
+.git/
+.github/
+.pytest_cache/
+.ruff_cache/
+**/__pycache__/
+**/*.egg-info/
+build/
+dist/
+tests/
+docs/
+tools/

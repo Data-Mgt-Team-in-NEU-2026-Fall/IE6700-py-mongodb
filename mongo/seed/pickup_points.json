@@ -1,0 +1,226 @@
+[
+  {
+    "_id": 1,
+    "pickupPointName": "Library entrance (Leo)",
+    "addressId": 10,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 1
+  },
+  {
+    "_id": 2,
+    "pickupPointName": "Library entrance (Liam)",
+    "addressId": 6,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 3
+  },
+  {
+    "_id": 3,
+    "pickupPointName": "Student Union lobby (Zoe)",
+    "addressId": 7,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 4
+  },
+  {
+    "_id": 4,
+    "pickupPointName": "Library entrance (Zoe)",
+    "addressId": 8,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 4
+  },
+  {
+    "_id": 5,
+    "pickupPointName": "Library entrance (Max)",
+    "addressId": 2,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 5
+  },
+  {
+    "_id": 6,
+    "pickupPointName": "Library entrance (Sophia)",
+    "addressId": 2,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 7
+  },
+  {
+    "_id": 7,
+    "pickupPointName": "Library entrance (Ava)",
+    "addressId": 6,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 9
+  },
+  {
+    "_id": 8,
+    "pickupPointName": "Student Union lobby (Eli)",
+    "addressId": 7,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 10
+  },
+  {
+    "_id": 9,
+    "pickupPointName": "Library entrance (Grace)",
+    "addressId": 10,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 11
+  },
+  {
+    "_id": 10,
+    "pickupPointName": "Student Union lobby (Sophia)",
+    "addressId": 1,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 12
+  },
+  {
+    "_id": 11,
+    "pickupPointName": "Library entrance (Sophia)",
+    "addressId": 2,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 12
+  },
+  {
+    "_id": 12,
+    "pickupPointName": "Student Union lobby (Leo)",
+    "addressId": 1,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 16
+  },
+  {
+    "_id": 13,
+    "pickupPointName": "Library entrance (Leo)",
+    "addressId": 2,
+    "description": "Next to the security desk, closed for renovation",
+    "activeStatus": false,
+    "ownerId": 16
+  },
+  {
+    "_id": 14,
+    "pickupPointName": "Library entrance (Alex)",
+    "addressId": 6,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 17
+  },
+  {
+    "_id": 15,
+    "pickupPointName": "Student Union lobby (Emma)",
+    "addressId": 1,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 18
+  },
+  {
+    "_id": 16,
+    "pickupPointName": "Library entrance (Ruby)",
+    "addressId": 8,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 19
+  },
+  {
+    "_id": 17,
+    "pickupPointName": "Student Union lobby (Ivy)",
+    "addressId": 9,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 20
+  },
+  {
+    "_id": 18,
+    "pickupPointName": "Library entrance (Ivy)",
+    "addressId": 10,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 20
+  },
+  {
+    "_id": 19,
+    "pickupPointName": "Library entrance (Ivy)",
+    "addressId": 4,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 21
+  },
+  {
+    "_id": 20,
+    "pickupPointName": "Student Union lobby (Owen)",
+    "addressId": 7,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 22
+  },
+  {
+    "_id": 21,
+    "pickupPointName": "Library entrance (Max)",
+    "addressId": 10,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 23
+  },
+  {
+    "_id": 22,
+    "pickupPointName": "Library entrance (Grace)",
+    "addressId": 6,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 25
+  },
+  {
+    "_id": 23,
+    "pickupPointName": "Student Union lobby (Chloe)",
+    "addressId": 1,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 26
+  },
+  {
+    "_id": 24,
+    "pickupPointName": "Library entrance (Ethan)",
+    "addressId": 10,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 27
+  },
+  {
+    "_id": 25,
+    "pickupPointName": "Student Union lobby (Ivy)",
+    "addressId": 5,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 28
+  },
+  {
+    "_id": 26,
+    "pickupPointName": "Library entrance (Ivy)",
+    "addressId": 6,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 28
+  },
+  {
+    "_id": 27,
+    "pickupPointName": "Library entrance (Noah)",
+    "addressId": 6,
+    "description": "Next to the security desk",
+    "activeStatus": true,
+    "ownerId": 29
+  },
+  {
+    "_id": 28,
+    "pickupPointName": "Student Union lobby (Leo)",
+    "addressId": 1,
+    "description": "Staffed front desk, open 8am-8pm",
+    "activeStatus": true,
+    "ownerId": 30
+  }
+]

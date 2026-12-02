@@ -1,0 +1,69 @@
+name: MongoDB validation
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  mongo-validation:
+    name: Load and check the course database (MongoDB 8.0)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # Throwaway credentials for a container that only lives for this job.
+      # No repository secrets are needed, so pull requests from forks run too.
+      MONGO_ROOT_USERNAME: root
+      MONGO_ROOT_PASSWORD: ie6700_ci_root
+      MONGODB_URI: mongodb://root:ie6700_ci_root@127.0.0.1:27017/?authSource=admin
+      MONGODB_DATABASE: seattle_marketplace
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      # The service container cannot pass --auth to mongod, so the container is started here.
+      - name: Start MongoDB 8.0 with authentication
+        run: |
+          docker run --detach --name ie6700-mongo -p 127.0.0.1:27017:27017 \
+            -e MONGO_INITDB_ROOT_USERNAME="$MONGO_ROOT_USERNAME" \
+            -e MONGO_INITDB_ROOT_PASSWORD="$MONGO_ROOT_PASSWORD" \
+            mongo:8.0 --auth
+
+      - name: Wait until MongoDB answers with the credentials
+        run: |
+          for attempt in $(seq 1 60); do
+            if docker exec ie6700-mongo mongosh --quiet \
+                -u "$MONGO_ROOT_USERNAME" -p "$MONGO_ROOT_PASSWORD" \
+                --authenticationDatabase admin --eval 'db.runCommand({ ping: 1 }).ok' 2>/dev/null | grep -q '^1$'; then
+              echo "MongoDB is ready after $attempt attempt(s)."
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs ie6700-mongo
+          exit 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Create .venv and install the project
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/python -m pip install -e ".[test]"
+
+      - name: Load the course database
+        run: .venv/bin/ie6700-mongo load
+
+      - name: Show the collection counts
+        run: .venv/bin/ie6700-mongo status
+
+      - name: Run the data-health checks
+        run: .venv/bin/ie6700-mongo check
+
+      - name: Assert the integration tests
+        run: .venv/bin/python -m pytest tests/integration -v

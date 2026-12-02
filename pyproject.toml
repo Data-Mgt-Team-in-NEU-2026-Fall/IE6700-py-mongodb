@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ie6700-mongo"
+dynamic = ["version"]
+description = "Load, check and practise on the IE6700 course MongoDB database (seed files, aggregation problems)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pymongo>=4.6,<5",
+    "python-dotenv>=1.0",
+    "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+ie6700-mongo = "ie6700_mongo.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "ie6700_mongo.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "problems: opt-in expected-number tests for the unsolved problems; run with python -m pytest -m problems",
+]
+# Problem tests are excluded from the default run and from CI.
+addopts = "-m \"not problems\""

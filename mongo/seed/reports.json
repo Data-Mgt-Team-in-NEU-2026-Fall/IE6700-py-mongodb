@@ -1,0 +1,486 @@
+[
+  {
+    "_id": 1,
+    "reason": "SCAM",
+    "description": "Report 1: Scam.",
+    "reportDate": {
+      "$date": "2026-06-04T00:00:00Z"
+    },
+    "status": "UNDER_REVIEW",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 1,
+    "handledById": 11,
+    "kind": "ITEM",
+    "itemId": 38
+  },
+  {
+    "_id": 2,
+    "reason": "SCAM",
+    "description": "Report 2: Scam.",
+    "reportDate": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "Duplicate of an earlier report.",
+    "handledAt": {
+      "$date": "2026-08-30T12:14:00Z"
+    },
+    "reporterId": 6,
+    "handledById": 14,
+    "kind": "ITEM",
+    "itemId": 29
+  },
+  {
+    "_id": 3,
+    "reason": "SPAM",
+    "description": "Report 3: Spam.",
+    "reportDate": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 21,
+    "handledById": null,
+    "kind": "ITEM",
+    "itemId": 37
+  },
+  {
+    "_id": 4,
+    "reason": "INAPPROPRIATE_CONTENT",
+    "description": "Report 4: Inappropriate content.",
+    "reportDate": {
+      "$date": "2026-06-30T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 15,
+    "handledById": null,
+    "kind": "ITEM",
+    "itemId": 40
+  },
+  {
+    "_id": 5,
+    "reason": "HARASSMENT",
+    "description": "Report 5: Harassment.",
+    "reportDate": {
+      "$date": "2026-07-18T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "Duplicate of an earlier report.",
+    "handledAt": {
+      "$date": "2026-07-25T15:35:00Z"
+    },
+    "reporterId": 25,
+    "handledById": 11,
+    "kind": "ITEM",
+    "itemId": 21
+  },
+  {
+    "_id": 6,
+    "reason": "HARASSMENT",
+    "description": "Report 6: Harassment.",
+    "reportDate": {
+      "$date": "2026-07-18T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 25,
+    "handledById": null,
+    "kind": "ITEM",
+    "itemId": 21
+  },
+  {
+    "_id": 7,
+    "reason": "WRONG_DESCRIPTION",
+    "description": "Report 7: Wrong item description.",
+    "reportDate": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "Evidence was not sufficient to act.",
+    "handledAt": {
+      "$date": "2026-08-16T10:49:00Z"
+    },
+    "reporterId": 14,
+    "handledById": 11,
+    "kind": "ITEM",
+    "itemId": 10
+  },
+  {
+    "_id": 8,
+    "reason": "HARASSMENT",
+    "description": "Report 8: Harassment.",
+    "reportDate": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 25,
+    "handledById": null,
+    "kind": "ITEM",
+    "itemId": 29
+  },
+  {
+    "_id": 9,
+    "reason": "COUNTERFEIT",
+    "description": "Report 9: Counterfeit item.",
+    "reportDate": {
+      "$date": "2026-10-04T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "No policy violation found.",
+    "handledAt": {
+      "$date": "2026-10-08T12:03:00Z"
+    },
+    "reporterId": 22,
+    "handledById": 11,
+    "kind": "ITEM",
+    "itemId": 5
+  },
+  {
+    "_id": 10,
+    "reason": "SCAM",
+    "description": "Report 10: Scam.",
+    "reportDate": {
+      "$date": "2026-10-02T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Confirmed against the chat log; refund arranged.",
+    "handledAt": {
+      "$date": "2026-10-07T13:10:00Z"
+    },
+    "reporterId": 2,
+    "handledById": 14,
+    "kind": "ITEM",
+    "itemId": 31
+  },
+  {
+    "_id": 11,
+    "reason": "SCAM",
+    "description": "Report 11: Scam.",
+    "reportDate": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 10,
+    "handledById": null,
+    "kind": "ITEM",
+    "itemId": 29
+  },
+  {
+    "_id": 12,
+    "reason": "WRONG_DESCRIPTION",
+    "description": "Report 12: Wrong item description.",
+    "reportDate": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Listing removed and seller warned.",
+    "handledAt": {
+      "$date": "2026-10-15T15:24:00Z"
+    },
+    "reporterId": 1,
+    "handledById": 8,
+    "kind": "ITEM",
+    "itemId": 20
+  },
+  {
+    "_id": 13,
+    "reason": "SCAM",
+    "description": "Report 13: Scam.",
+    "reportDate": {
+      "$date": "2026-09-27T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "Evidence was not sufficient to act.",
+    "handledAt": {
+      "$date": "2026-10-05T16:31:00Z"
+    },
+    "reporterId": 2,
+    "handledById": 11,
+    "kind": "ORDER",
+    "orderId": 9
+  },
+  {
+    "_id": 14,
+    "reason": "SPAM",
+    "description": "Report 14: Spam.",
+    "reportDate": {
+      "$date": "2026-09-11T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Seller contacted and issue fixed.",
+    "handledAt": {
+      "$date": "2026-09-13T10:38:00Z"
+    },
+    "reporterId": 20,
+    "handledById": 14,
+    "kind": "ORDER",
+    "orderId": 19
+  },
+  {
+    "_id": 15,
+    "reason": "SPAM",
+    "description": "Report 15: Spam.",
+    "reportDate": {
+      "$date": "2026-10-14T00:00:00Z"
+    },
+    "status": "UNDER_REVIEW",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 10,
+    "handledById": 15,
+    "kind": "ORDER",
+    "orderId": 2
+  },
+  {
+    "_id": 16,
+    "reason": "COUNTERFEIT",
+    "description": "Report 16: Counterfeit item.",
+    "reportDate": {
+      "$date": "2026-05-04T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Confirmed against the chat log; refund arranged.",
+    "handledAt": {
+      "$date": "2026-05-08T12:52:00Z"
+    },
+    "reporterId": 18,
+    "handledById": 8,
+    "kind": "ORDER",
+    "orderId": 12
+  },
+  {
+    "_id": 17,
+    "reason": "SCAM",
+    "description": "Report 17: Scam.",
+    "reportDate": {
+      "$date": "2026-08-27T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "Duplicate of an earlier report.",
+    "handledAt": {
+      "$date": "2026-09-01T13:59:00Z"
+    },
+    "reporterId": 3,
+    "handledById": 11,
+    "kind": "ORDER",
+    "orderId": 17
+  },
+  {
+    "_id": 18,
+    "reason": "SPAM",
+    "description": "Report 18: Spam.",
+    "reportDate": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Listing removed and seller warned.",
+    "handledAt": {
+      "$date": "2026-09-08T14:06:00Z"
+    },
+    "reporterId": 16,
+    "handledById": 14,
+    "kind": "ORDER",
+    "orderId": 3
+  },
+  {
+    "_id": 19,
+    "reason": "HARASSMENT",
+    "description": "Report 19: Harassment.",
+    "reportDate": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 27,
+    "handledById": null,
+    "kind": "ORDER",
+    "orderId": 10
+  },
+  {
+    "_id": 20,
+    "reason": "SCAM",
+    "description": "Report 20: Scam.",
+    "reportDate": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "status": "UNDER_REVIEW",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 27,
+    "handledById": 8,
+    "kind": "ORDER",
+    "orderId": 15
+  },
+  {
+    "_id": 21,
+    "reason": "HARASSMENT",
+    "description": "Report 21: Harassment.",
+    "reportDate": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "No policy violation found.",
+    "handledAt": {
+      "$date": "2026-07-23T10:27:00Z"
+    },
+    "reporterId": 11,
+    "handledById": 8,
+    "kind": "ORDER",
+    "orderId": 15
+  },
+  {
+    "_id": 22,
+    "reason": "COUNTERFEIT",
+    "description": "Report 22: Counterfeit item.",
+    "reportDate": {
+      "$date": "2026-04-04T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 23,
+    "handledById": null,
+    "kind": "ORDER",
+    "orderId": 2
+  },
+  {
+    "_id": 23,
+    "reason": "SCAM",
+    "description": "Report 23: Scam.",
+    "reportDate": {
+      "$date": "2026-03-25T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "Duplicate of an earlier report.",
+    "handledAt": {
+      "$date": "2026-03-29T12:41:00Z"
+    },
+    "reporterId": 10,
+    "handledById": 15,
+    "kind": "ORDER",
+    "orderId": 2
+  },
+  {
+    "_id": 24,
+    "reason": "SCAM",
+    "description": "Report 24: Scam.",
+    "reportDate": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Listing removed and seller warned.",
+    "handledAt": {
+      "$date": "2026-08-30T13:48:00Z"
+    },
+    "reporterId": 18,
+    "handledById": 8,
+    "kind": "ORDER",
+    "orderId": 12
+  },
+  {
+    "_id": 25,
+    "reason": "WRONG_DESCRIPTION",
+    "description": "Report 25: Wrong item description.",
+    "reportDate": {
+      "$date": "2026-10-12T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 28,
+    "handledById": null,
+    "kind": "ITEM",
+    "itemId": 12
+  },
+  {
+    "_id": 26,
+    "reason": "SCAM",
+    "description": "Report 26: Scam.",
+    "reportDate": {
+      "$date": "2026-10-18T00:00:00Z"
+    },
+    "status": "UNDER_REVIEW",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 1,
+    "handledById": 14,
+    "kind": "ITEM",
+    "itemId": 33
+  },
+  {
+    "_id": 27,
+    "reason": "SPAM",
+    "description": "Report 27: Spam.",
+    "reportDate": {
+      "$date": "2026-08-30T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Listing removed and seller warned.",
+    "handledAt": {
+      "$date": "2026-09-07T16:09:00Z"
+    },
+    "reporterId": 4,
+    "handledById": 15,
+    "kind": "ITEM",
+    "itemId": 35
+  },
+  {
+    "_id": 28,
+    "reason": "HARASSMENT",
+    "description": "Report 28: Harassment.",
+    "reportDate": {
+      "$date": "2026-09-15T00:00:00Z"
+    },
+    "status": "DISMISSED",
+    "resolutionNote": "Evidence was not sufficient to act.",
+    "handledAt": {
+      "$date": "2026-09-17T10:16:00Z"
+    },
+    "reporterId": 22,
+    "handledById": 8,
+    "kind": "ORDER",
+    "orderId": 21
+  },
+  {
+    "_id": 29,
+    "reason": "SCAM",
+    "description": "Report 29: Scam.",
+    "reportDate": {
+      "$date": "2026-10-20T00:00:00Z"
+    },
+    "status": "RECEIVED",
+    "resolutionNote": null,
+    "handledAt": null,
+    "reporterId": 22,
+    "handledById": null,
+    "kind": "ORDER",
+    "orderId": 23
+  },
+  {
+    "_id": 30,
+    "reason": "INAPPROPRIATE_CONTENT",
+    "description": "Report 30: Inappropriate content.",
+    "reportDate": {
+      "$date": "2026-10-10T00:00:00Z"
+    },
+    "status": "RESOLVED",
+    "resolutionNote": "Listing removed and seller warned.",
+    "handledAt": {
+      "$date": "2026-10-14T12:30:00Z"
+    },
+    "reporterId": 19,
+    "handledById": 14,
+    "kind": "ORDER",
+    "orderId": 28
+  }
+]

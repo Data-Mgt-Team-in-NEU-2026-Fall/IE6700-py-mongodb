@@ -1,0 +1,22 @@
+[
+  {
+    "_id": 1,
+    "roleName": "Student"
+  },
+  {
+    "_id": 2,
+    "roleName": "Staff"
+  },
+  {
+    "_id": 3,
+    "roleName": "Faculty"
+  },
+  {
+    "_id": 4,
+    "roleName": "Alumni"
+  },
+  {
+    "_id": 5,
+    "roleName": "Admin"
+  }
+]

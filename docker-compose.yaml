@@ -1,0 +1,44 @@
+name: neu-ie6700-mongo
+
+# Local MongoDB 8.0 sandbox for the course data.
+#   docker compose up -d --wait          start the server and wait until it is healthy
+#   docker compose run --rm app ie6700-mongo status
+#                                        run the tool in a container (profile app)
+# The server is published on 127.0.0.1 only. Change the host port with MONGO_PORT and the
+# root password with MONGO_ROOT_PASSWORD (also in MONGODB_URI in your .env).
+
+services:
+  mongo:
+    image: mongo:8.0
+    command:
+      - --auth
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:-ie6700_local_root}
+    ports:
+      - "127.0.0.1:${MONGO_PORT:-27018}:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 3s
+      timeout: 5s
+      start_period: 15s
+      retries: 40
+    stop_grace_period: 30s
+
+  app:
+    profiles: ["app"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ie6700-mongo:local
+    environment:
+      MONGODB_URI: mongodb://root:${MONGO_ROOT_PASSWORD:-ie6700_local_root}@mongo:27017/?authSource=admin
+      MONGODB_DATABASE: seattle_marketplace
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  mongo_data:

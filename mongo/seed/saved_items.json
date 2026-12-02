@@ -1,0 +1,506 @@
+[
+  {
+    "userId": 1,
+    "itemId": 19,
+    "dateSaved": {
+      "$date": "2026-09-04T00:00:00Z"
+    }
+  },
+  {
+    "userId": 1,
+    "itemId": 32,
+    "dateSaved": {
+      "$date": "2026-03-19T00:00:00Z"
+    }
+  },
+  {
+    "userId": 2,
+    "itemId": 10,
+    "dateSaved": {
+      "$date": "2026-02-09T00:00:00Z"
+    }
+  },
+  {
+    "userId": 2,
+    "itemId": 23,
+    "dateSaved": {
+      "$date": "2026-02-06T00:00:00Z"
+    }
+  },
+  {
+    "userId": 2,
+    "itemId": 36,
+    "dateSaved": {
+      "$date": "2026-05-14T00:00:00Z"
+    }
+  },
+  {
+    "userId": 3,
+    "itemId": 1,
+    "dateSaved": {
+      "$date": "2026-02-11T00:00:00Z"
+    }
+  },
+  {
+    "userId": 3,
+    "itemId": 14,
+    "dateSaved": {
+      "$date": "2026-07-09T00:00:00Z"
+    }
+  },
+  {
+    "userId": 3,
+    "itemId": 27,
+    "dateSaved": {
+      "$date": "2026-08-08T00:00:00Z"
+    }
+  },
+  {
+    "userId": 4,
+    "itemId": 5,
+    "dateSaved": {
+      "$date": "2026-10-05T00:00:00Z"
+    }
+  },
+  {
+    "userId": 4,
+    "itemId": 18,
+    "dateSaved": {
+      "$date": "2026-10-24T00:00:00Z"
+    }
+  },
+  {
+    "userId": 4,
+    "itemId": 31,
+    "dateSaved": {
+      "$date": "2026-03-08T00:00:00Z"
+    }
+  },
+  {
+    "userId": 5,
+    "itemId": 9,
+    "dateSaved": {
+      "$date": "2026-03-18T00:00:00Z"
+    }
+  },
+  {
+    "userId": 5,
+    "itemId": 22,
+    "dateSaved": {
+      "$date": "2026-02-12T00:00:00Z"
+    }
+  },
+  {
+    "userId": 5,
+    "itemId": 35,
+    "dateSaved": {
+      "$date": "2026-05-03T00:00:00Z"
+    }
+  },
+  {
+    "userId": 6,
+    "itemId": 13,
+    "dateSaved": {
+      "$date": "2026-02-16T00:00:00Z"
+    }
+  },
+  {
+    "userId": 6,
+    "itemId": 26,
+    "dateSaved": {
+      "$date": "2026-07-19T00:00:00Z"
+    }
+  },
+  {
+    "userId": 6,
+    "itemId": 39,
+    "dateSaved": {
+      "$date": "2026-06-19T00:00:00Z"
+    }
+  },
+  {
+    "userId": 7,
+    "itemId": 4,
+    "dateSaved": {
+      "$date": "2026-10-17T00:00:00Z"
+    }
+  },
+  {
+    "userId": 7,
+    "itemId": 17,
+    "dateSaved": {
+      "$date": "2026-06-28T00:00:00Z"
+    }
+  },
+  {
+    "userId": 7,
+    "itemId": 30,
+    "dateSaved": {
+      "$date": "2026-09-13T00:00:00Z"
+    }
+  },
+  {
+    "userId": 9,
+    "itemId": 8,
+    "dateSaved": {
+      "$date": "2026-04-12T00:00:00Z"
+    }
+  },
+  {
+    "userId": 9,
+    "itemId": 34,
+    "dateSaved": {
+      "$date": "2026-04-13T00:00:00Z"
+    }
+  },
+  {
+    "userId": 10,
+    "itemId": 12,
+    "dateSaved": {
+      "$date": "2025-12-28T00:00:00Z"
+    }
+  },
+  {
+    "userId": 10,
+    "itemId": 25,
+    "dateSaved": {
+      "$date": "2026-10-15T00:00:00Z"
+    }
+  },
+  {
+    "userId": 10,
+    "itemId": 38,
+    "dateSaved": {
+      "$date": "2026-06-08T00:00:00Z"
+    }
+  },
+  {
+    "userId": 12,
+    "itemId": 16,
+    "dateSaved": {
+      "$date": "2026-03-15T00:00:00Z"
+    }
+  },
+  {
+    "userId": 12,
+    "itemId": 29,
+    "dateSaved": {
+      "$date": "2026-09-02T00:00:00Z"
+    }
+  },
+  {
+    "userId": 13,
+    "itemId": 7,
+    "dateSaved": {
+      "$date": "2026-01-06T00:00:00Z"
+    }
+  },
+  {
+    "userId": 13,
+    "itemId": 20,
+    "dateSaved": {
+      "$date": "2026-10-09T00:00:00Z"
+    }
+  },
+  {
+    "userId": 13,
+    "itemId": 33,
+    "dateSaved": {
+      "$date": "2026-04-02T00:00:00Z"
+    }
+  },
+  {
+    "userId": 16,
+    "itemId": 11,
+    "dateSaved": {
+      "$date": "2026-05-22T00:00:00Z"
+    }
+  },
+  {
+    "userId": 16,
+    "itemId": 24,
+    "dateSaved": {
+      "$date": "2026-07-20T00:00:00Z"
+    }
+  },
+  {
+    "userId": 16,
+    "itemId": 37,
+    "dateSaved": {
+      "$date": "2026-05-28T00:00:00Z"
+    }
+  },
+  {
+    "userId": 17,
+    "itemId": 2,
+    "dateSaved": {
+      "$date": "2026-02-21T00:00:00Z"
+    }
+  },
+  {
+    "userId": 17,
+    "itemId": 15,
+    "dateSaved": {
+      "$date": "2026-07-16T00:00:00Z"
+    }
+  },
+  {
+    "userId": 17,
+    "itemId": 28,
+    "dateSaved": {
+      "$date": "2026-08-13T00:00:00Z"
+    }
+  },
+  {
+    "userId": 18,
+    "itemId": 6,
+    "dateSaved": {
+      "$date": "2025-12-29T00:00:00Z"
+    }
+  },
+  {
+    "userId": 18,
+    "itemId": 19,
+    "dateSaved": {
+      "$date": "2026-09-07T00:00:00Z"
+    }
+  },
+  {
+    "userId": 18,
+    "itemId": 32,
+    "dateSaved": {
+      "$date": "2026-03-22T00:00:00Z"
+    }
+  },
+  {
+    "userId": 19,
+    "itemId": 10,
+    "dateSaved": {
+      "$date": "2026-02-06T00:00:00Z"
+    }
+  },
+  {
+    "userId": 19,
+    "itemId": 23,
+    "dateSaved": {
+      "$date": "2026-02-06T00:00:00Z"
+    }
+  },
+  {
+    "userId": 19,
+    "itemId": 36,
+    "dateSaved": {
+      "$date": "2026-05-17T00:00:00Z"
+    }
+  },
+  {
+    "userId": 20,
+    "itemId": 1,
+    "dateSaved": {
+      "$date": "2026-02-14T00:00:00Z"
+    }
+  },
+  {
+    "userId": 20,
+    "itemId": 14,
+    "dateSaved": {
+      "$date": "2026-07-09T00:00:00Z"
+    }
+  },
+  {
+    "userId": 20,
+    "itemId": 27,
+    "dateSaved": {
+      "$date": "2026-08-02T00:00:00Z"
+    }
+  },
+  {
+    "userId": 21,
+    "itemId": 5,
+    "dateSaved": {
+      "$date": "2026-10-08T00:00:00Z"
+    }
+  },
+  {
+    "userId": 21,
+    "itemId": 31,
+    "dateSaved": {
+      "$date": "2026-03-11T00:00:00Z"
+    }
+  },
+  {
+    "userId": 22,
+    "itemId": 9,
+    "dateSaved": {
+      "$date": "2026-03-18T00:00:00Z"
+    }
+  },
+  {
+    "userId": 22,
+    "itemId": 22,
+    "dateSaved": {
+      "$date": "2026-02-12T00:00:00Z"
+    }
+  },
+  {
+    "userId": 22,
+    "itemId": 35,
+    "dateSaved": {
+      "$date": "2026-04-27T00:00:00Z"
+    }
+  },
+  {
+    "userId": 23,
+    "itemId": 13,
+    "dateSaved": {
+      "$date": "2026-02-19T00:00:00Z"
+    }
+  },
+  {
+    "userId": 23,
+    "itemId": 26,
+    "dateSaved": {
+      "$date": "2026-07-22T00:00:00Z"
+    }
+  },
+  {
+    "userId": 23,
+    "itemId": 39,
+    "dateSaved": {
+      "$date": "2026-06-22T00:00:00Z"
+    }
+  },
+  {
+    "userId": 24,
+    "itemId": 4,
+    "dateSaved": {
+      "$date": "2026-10-14T00:00:00Z"
+    }
+  },
+  {
+    "userId": 24,
+    "itemId": 17,
+    "dateSaved": {
+      "$date": "2026-06-25T00:00:00Z"
+    }
+  },
+  {
+    "userId": 24,
+    "itemId": 30,
+    "dateSaved": {
+      "$date": "2026-09-16T00:00:00Z"
+    }
+  },
+  {
+    "userId": 25,
+    "itemId": 8,
+    "dateSaved": {
+      "$date": "2026-04-15T00:00:00Z"
+    }
+  },
+  {
+    "userId": 25,
+    "itemId": 21,
+    "dateSaved": {
+      "$date": "2026-07-20T00:00:00Z"
+    }
+  },
+  {
+    "userId": 25,
+    "itemId": 34,
+    "dateSaved": {
+      "$date": "2026-04-16T00:00:00Z"
+    }
+  },
+  {
+    "userId": 26,
+    "itemId": 25,
+    "dateSaved": {
+      "$date": "2026-10-12T00:00:00Z"
+    }
+  },
+  {
+    "userId": 26,
+    "itemId": 38,
+    "dateSaved": {
+      "$date": "2026-06-11T00:00:00Z"
+    }
+  },
+  {
+    "userId": 27,
+    "itemId": 3,
+    "dateSaved": {
+      "$date": "2026-08-28T00:00:00Z"
+    }
+  },
+  {
+    "userId": 27,
+    "itemId": 16,
+    "dateSaved": {
+      "$date": "2026-03-15T00:00:00Z"
+    }
+  },
+  {
+    "userId": 27,
+    "itemId": 29,
+    "dateSaved": {
+      "$date": "2026-08-30T00:00:00Z"
+    }
+  },
+  {
+    "userId": 28,
+    "itemId": 7,
+    "dateSaved": {
+      "$date": "2026-01-06T00:00:00Z"
+    }
+  },
+  {
+    "userId": 28,
+    "itemId": 20,
+    "dateSaved": {
+      "$date": "2026-10-12T00:00:00Z"
+    }
+  },
+  {
+    "userId": 29,
+    "itemId": 11,
+    "dateSaved": {
+      "$date": "2026-05-19T00:00:00Z"
+    }
+  },
+  {
+    "userId": 29,
+    "itemId": 24,
+    "dateSaved": {
+      "$date": "2026-07-20T00:00:00Z"
+    }
+  },
+  {
+    "userId": 29,
+    "itemId": 37,
+    "dateSaved": {
+      "$date": "2026-05-22T00:00:00Z"
+    }
+  },
+  {
+    "userId": 30,
+    "itemId": 2,
+    "dateSaved": {
+      "$date": "2026-02-24T00:00:00Z"
+    }
+  },
+  {
+    "userId": 30,
+    "itemId": 15,
+    "dateSaved": {
+      "$date": "2026-07-16T00:00:00Z"
+    }
+  },
+  {
+    "userId": 30,
+    "itemId": 28,
+    "dateSaved": {
+      "$date": "2026-08-19T00:00:00Z"
+    }
+  }
+]
