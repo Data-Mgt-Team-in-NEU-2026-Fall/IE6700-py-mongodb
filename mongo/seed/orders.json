@@ -1,634 +1,93 @@
 [
   {
-    "_id": 1,
-    "agreedPrice": {
-      "$numberDecimal": "380.00"
-    },
-    "transactionDate": {
-      "$date": "2026-02-17T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-02-19T13:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-02-19T13:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 1,
-    "pickupPointId": 27,
-    "itemId": 1,
-    "buyerId": 18,
-    "sellerId": 29
-  },
-  {
-    "_id": 2,
-    "agreedPrice": {
-      "$numberDecimal": "135.00"
-    },
-    "transactionDate": {
-      "$date": "2026-02-26T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-02-28T14:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-02-28T14:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 2,
-    "pickupPointId": 21,
-    "itemId": 2,
-    "buyerId": 10,
-    "sellerId": 23
-  },
-  {
-    "_id": 3,
-    "agreedPrice": {
-      "$numberDecimal": "40.00"
-    },
-    "transactionDate": {
-      "$date": "2026-09-01T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-09-03T15:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-09-03T15:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 3,
-    "pickupPointId": 12,
-    "itemId": 3,
-    "buyerId": 4,
-    "sellerId": 16
-  },
-  {
     "_id": 4,
+    "itemId": 4,
+    "buyerId": 22,
+    "sellerId": 12,
     "agreedPrice": {
       "$numberDecimal": "15.00"
     },
+    "status": "COMPLETED",
     "transactionDate": {
       "$date": "2026-10-20T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-10-22T16:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-10-22T16:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 4,
-    "pickupPointId": 10,
-    "itemId": 4,
-    "buyerId": 22,
-    "sellerId": 12
-  },
-  {
-    "_id": 5,
-    "agreedPrice": {
-      "$numberDecimal": "100.00"
-    },
-    "transactionDate": {
-      "$date": "2026-10-10T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-10-12T12:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-10-12T12:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 5,
-    "pickupPointId": 27,
-    "itemId": 5,
-    "buyerId": 14,
-    "sellerId": 29
-  },
-  {
-    "_id": 6,
-    "agreedPrice": {
-      "$numberDecimal": "25.00"
-    },
-    "transactionDate": {
-      "$date": "2026-01-02T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-01-04T13:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-01-04T13:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 6,
-    "pickupPointId": 21,
-    "itemId": 6,
-    "buyerId": 12,
-    "sellerId": 23
-  },
-  {
-    "_id": 7,
-    "agreedPrice": {
-      "$numberDecimal": "110.00"
-    },
-    "transactionDate": {
-      "$date": "2026-01-09T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-01-11T14:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-01-11T14:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 7,
-    "pickupPointId": 20,
-    "itemId": 7,
-    "buyerId": 12,
-    "sellerId": 22
-  },
-  {
-    "_id": 8,
-    "agreedPrice": {
-      "$numberDecimal": "75.00"
-    },
-    "transactionDate": {
-      "$date": "2026-04-17T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-04-19T15:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-04-19T15:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 8,
-    "pickupPointId": 3,
-    "itemId": 8,
-    "buyerId": 28,
-    "sellerId": 4
+    }
   },
   {
     "_id": 9,
+    "itemId": 9,
+    "buyerId": 2,
+    "sellerId": 1,
     "agreedPrice": {
       "$numberDecimal": "30.00"
     },
+    "status": "COMPLETED",
     "transactionDate": {
       "$date": "2026-03-22T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-03-24T16:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-03-24T16:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 9,
-    "pickupPointId": 1,
-    "itemId": 9,
-    "buyerId": 2,
-    "sellerId": 1
-  },
-  {
-    "_id": 10,
-    "agreedPrice": {
-      "$numberDecimal": "35.00"
-    },
-    "transactionDate": {
-      "$date": "2026-02-12T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-02-14T12:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-02-14T12:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 10,
-    "pickupPointId": 2,
-    "itemId": 10,
-    "buyerId": 27,
-    "sellerId": 3
-  },
-  {
-    "_id": 11,
-    "agreedPrice": {
-      "$numberDecimal": "50.00"
-    },
-    "transactionDate": {
-      "$date": "2026-05-24T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-05-26T13:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-05-26T13:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 11,
-    "pickupPointId": 22,
-    "itemId": 11,
-    "buyerId": 5,
-    "sellerId": 25
-  },
-  {
-    "_id": 12,
-    "agreedPrice": {
-      "$numberDecimal": "12.00"
-    },
-    "transactionDate": {
-      "$date": "2026-01-01T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-01-03T14:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-01-03T14:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 12,
-    "pickupPointId": 15,
-    "itemId": 12,
-    "buyerId": 9,
-    "sellerId": 18
-  },
-  {
-    "_id": 13,
-    "agreedPrice": {
-      "$numberDecimal": "65.00"
-    },
-    "transactionDate": {
-      "$date": "2026-02-22T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-02-24T15:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-02-24T15:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 13,
-    "pickupPointId": 14,
-    "itemId": 13,
-    "buyerId": 15,
-    "sellerId": 17
-  },
-  {
-    "_id": 14,
-    "agreedPrice": {
-      "$numberDecimal": "55.00"
-    },
-    "transactionDate": {
-      "$date": "2026-07-11T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-07-13T16:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-07-13T16:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 14,
-    "pickupPointId": 19,
-    "itemId": 14,
-    "buyerId": 28,
-    "sellerId": 21
-  },
-  {
-    "_id": 15,
-    "agreedPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "transactionDate": {
-      "$date": "2026-07-20T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-07-22T12:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-07-22T12:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 15,
-    "pickupPointId": 24,
-    "itemId": 15,
-    "buyerId": 11,
-    "sellerId": 27
-  },
-  {
-    "_id": 16,
-    "agreedPrice": {
-      "$numberDecimal": "250.00"
-    },
-    "transactionDate": {
-      "$date": "2026-03-18T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-03-20T13:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-03-20T13:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 16,
-    "pickupPointId": 9,
-    "itemId": 16,
-    "buyerId": 14,
-    "sellerId": 11
-  },
-  {
-    "_id": 17,
-    "agreedPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "transactionDate": {
-      "$date": "2026-06-30T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-07-02T14:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-07-02T14:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 17,
-    "pickupPointId": 24,
-    "itemId": 17,
-    "buyerId": 3,
-    "sellerId": 27
+    }
   },
   {
     "_id": 18,
+    "itemId": 18,
+    "buyerId": 3,
+    "sellerId": 12,
     "agreedPrice": {
       "$numberDecimal": "40.00"
     },
+    "status": "PENDING",
     "transactionDate": {
       "$date": "2026-10-28T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-11-04T14:00:00Z"
-    },
-    "status": "PENDING",
-    "completedAt": null,
-    "cancelledAt": null,
-    "purchaseRequestId": 18,
-    "pickupPointId": 10,
-    "itemId": 18,
-    "buyerId": 3,
-    "sellerId": 12
+    }
   },
   {
     "_id": 19,
+    "itemId": 19,
+    "buyerId": 9,
+    "sellerId": 20,
     "agreedPrice": {
       "$numberDecimal": "60.00"
     },
+    "status": "CANCELLED",
     "transactionDate": {
       "$date": "2026-09-10T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-09-14T13:00:00Z"
-    },
-    "status": "CANCELLED",
-    "completedAt": null,
-    "cancelledAt": {
-      "$date": "2026-09-12T10:00:00Z"
-    },
-    "purchaseRequestId": 19,
-    "pickupPointId": 17,
-    "itemId": 19,
-    "buyerId": 9,
-    "sellerId": 20
+    }
   },
   {
     "_id": 20,
+    "itemId": 20,
+    "buyerId": 26,
+    "sellerId": 12,
     "agreedPrice": {
       "$numberDecimal": "10.00"
     },
+    "status": "COMPLETED",
     "transactionDate": {
       "$date": "2026-10-14T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-10-16T12:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-10-16T12:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 20,
-    "pickupPointId": 10,
-    "itemId": 20,
-    "buyerId": 26,
-    "sellerId": 12
+    }
   },
   {
     "_id": 21,
+    "itemId": 21,
+    "buyerId": 4,
+    "sellerId": 22,
     "agreedPrice": {
       "$numberDecimal": "20.00"
     },
+    "status": "COMPLETED",
     "transactionDate": {
       "$date": "2026-07-24T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-07-26T13:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-07-26T13:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 21,
-    "pickupPointId": 20,
-    "itemId": 21,
-    "buyerId": 4,
-    "sellerId": 22
-  },
-  {
-    "_id": 22,
-    "agreedPrice": {
-      "$numberDecimal": "15.00"
-    },
-    "transactionDate": {
-      "$date": "2026-02-15T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-02-17T14:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-02-17T14:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 22,
-    "pickupPointId": 8,
-    "itemId": 22,
-    "buyerId": 20,
-    "sellerId": 10
-  },
-  {
-    "_id": 23,
-    "agreedPrice": {
-      "$numberDecimal": "55.00"
-    },
-    "transactionDate": {
-      "$date": "2026-02-08T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-02-10T15:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-02-10T15:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 23,
-    "pickupPointId": 5,
-    "itemId": 23,
-    "buyerId": 22,
-    "sellerId": 5
-  },
-  {
-    "_id": 24,
-    "agreedPrice": {
-      "$numberDecimal": "10.00"
-    },
-    "transactionDate": {
-      "$date": "2026-07-24T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-07-26T16:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-07-26T16:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 24,
-    "pickupPointId": 3,
-    "itemId": 24,
-    "buyerId": 25,
-    "sellerId": 4
-  },
-  {
-    "_id": 25,
-    "agreedPrice": {
-      "$numberDecimal": "30.00"
-    },
-    "transactionDate": {
-      "$date": "2026-10-18T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-10-20T12:00:00Z"
-    },
-    "status": "COMPLETED",
-    "completedAt": {
-      "$date": "2026-10-20T12:15:00Z"
-    },
-    "cancelledAt": null,
-    "purchaseRequestId": 25,
-    "pickupPointId": 24,
-    "itemId": 25,
-    "buyerId": 20,
-    "sellerId": 27
+    }
   },
   {
     "_id": 26,
+    "itemId": 26,
+    "buyerId": 2,
+    "sellerId": 1,
     "agreedPrice": {
       "$numberDecimal": "205.00"
     },
+    "status": "PENDING",
     "transactionDate": {
       "$date": "2026-10-25T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-11-03T12:30:00Z"
-    },
-    "status": "PENDING",
-    "completedAt": null,
-    "cancelledAt": null,
-    "purchaseRequestId": 26,
-    "pickupPointId": 1,
-    "itemId": 26,
-    "buyerId": 2,
-    "sellerId": 1
-  },
-  {
-    "_id": 27,
-    "agreedPrice": {
-      "$numberDecimal": "8.00"
-    },
-    "transactionDate": {
-      "$date": "2026-10-27T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-11-05T16:00:00Z"
-    },
-    "status": "PENDING",
-    "completedAt": null,
-    "cancelledAt": null,
-    "purchaseRequestId": 27,
-    "pickupPointId": 7,
-    "itemId": 27,
-    "buyerId": 5,
-    "sellerId": 9
-  },
-  {
-    "_id": 28,
-    "agreedPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "transactionDate": {
-      "$date": "2026-10-03T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-10-08T13:00:00Z"
-    },
-    "status": "CANCELLED",
-    "completedAt": null,
-    "cancelledAt": {
-      "$date": "2026-10-05T09:30:00Z"
-    },
-    "purchaseRequestId": 28,
-    "pickupPointId": 16,
-    "itemId": 28,
-    "buyerId": 9,
-    "sellerId": 19
-  },
-  {
-    "_id": 29,
-    "agreedPrice": {
-      "$numberDecimal": "15.00"
-    },
-    "transactionDate": {
-      "$date": "2026-09-21T00:00:00Z"
-    },
-    "pickupDateTime": {
-      "$date": "2026-09-26T15:00:00Z"
-    },
-    "status": "CANCELLED",
-    "completedAt": null,
-    "cancelledAt": {
-      "$date": "2026-09-23T11:00:00Z"
-    },
-    "purchaseRequestId": 29,
-    "pickupPointId": 23,
-    "itemId": 29,
-    "buyerId": 13,
-    "sellerId": 26
+    }
   }
 ]

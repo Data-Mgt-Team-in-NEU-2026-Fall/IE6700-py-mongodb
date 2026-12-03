@@ -1,33 +1,32 @@
-# Course Application Problems (MongoDB Data Analysis)
+# Course Queries (MongoDB)
 
-Course requirement: build a Python application that connects to a database, embeds at least 3 queries that retrieve data, and performs simple analysis on the retrieved data. Modeling is not required. This variant implements every problem as a MongoDB aggregation with PyMongo; the MySQL variant of the same problems is in the IE6700-py repository.
+Course requirement: an implementation in MongoDB with at least 3 queries that are created and tested, and the query results. Modeling is not required.
 
-Six problems are given here, and each person owns 2. Each problem states its business question, the data it needs, the Python analysis, and the expected results. The expected results are based on the seed data loaded by `ie6700-mongo load`. Problem files follow [TEMPLATE.md](TEMPLATE.md). The template is kept so that new problems can use it later.
+Six queries are given here, and each person owns 2: the first reads **one collection**, the second **two collections**. Each query is **one file** in [`queries/`](../../queries/): the aggregation pipeline plus the result it must give (`expect`). The command `ie6700-mongo run` reads the file, runs the pipeline on the loaded database and checks the result. There is no Python to write.
 
-To implement and verify a problem, follow [GUIDE.md](GUIDE.md). A worked, solved example is in [EXAMPLE.md](EXAMPLE.md).
+How to write or change a query: [GUIDE.md](GUIDE.md). A worked, solved example: [EXAMPLE.md](EXAMPLE.md).
 
-## Problems and Assignments
+## Queries and assignments
 
-The assignments are suggestions and can be edited directly in the table below.
-
-| ID | Problem | Subsystems involved | Owner | Status |
+| ID | Query | Collections | Owner | Status |
 | --- | --- | --- | --- | --- |
-| [P1](P1-search-and-price.md) | Item search and price overview | Items and discovery | Kun Yu | Not started |
-| [P2](P2-seller-report.md) | Seller performance report | Items, orders, reviews | Eduardo Gonzalez | Not started |
-| [P3](P3-request-funnel.md) | Purchase request conversion funnel | Purchase requests, orders | Yuan Xia | Not started |
-| [P4](P4-pickup-and-cross-campus.md) | Pickup points and cross-campus transactions | Pickup points, campuses | Kun Yu | Not started |
-| [P5](P5-messaging-activity.md) | Conversation and message activity | Messaging | Eduardo Gonzalez | Not started |
-| [P6](P6-trust-and-safety.md) | Trust analysis of reviews and reports | Reviews, reports | Yuan Xia | Not started |
+| [P1](P1-search-and-price.md) | Available item search and price overview | 1: `items` | Kun Yu | Implemented |
+| [P2](P2-seller-report.md) | Seller order report | 1: `orders` | Eduardo Gonzalez | Open |
+| [P3](P3-request-status.md) | Purchase request outcomes | 1: `purchase_requests` | Yuan Xia | Open |
+| [P4](P4-order-prices.md) | Completed orders versus asking price | 2: `orders`, `items` | Kun Yu | Implemented |
+| [P5](P5-seller-items.md) | Items per seller | 2: `items`, `users` | Eduardo Gonzalez | Open |
+| [P6](P6-review-ratings.md) | Review ratings by account status | 2: `reviews`, `users` | Yuan Xia | Open |
 
-## Requirements Shared by All Problems
+P1 and P4 (Kun Yu) are implemented and checked. P2, P3, P5 and P6 (Eduardo Gonzalez and Yuan Xia) are open: their briefs give the question, the data needed and the expected results, and each owner writes the query file.
 
-1. **One aggregation per problem**: each problem is built around a single `aggregate` pipeline on one collection, with `$lookup`, `$unwind`, `$group`, `$match` or `$sort` as needed. The problem files state the problem and the data needed; the owner writes the pipeline in the Python module. User input is passed as bound values, never built into the pipeline text. The course requirement of at least 3 embedded queries is met by the project as a whole (6 problems, 6 aggregations), and each owner's two problems give two.
-2. **Analysis in Python**: the aggregation returns summary documents, and Python computes the problem's metrics from them (ratios, averages, rankings). Printing raw documents alone is not enough.
-3. **Read-only**: only reads; never write to the database or to any file under `repos/IE6700-py`.
-4. **No modeling**: simple statistics only.
-5. **Connection configuration**: reuse the `ie6700-mongo` configuration (`MONGODB_URI` and `MONGODB_DATABASE`, see `.env.example`). Code goes in `src/ie6700_mongo/analytics/`, one module per problem.
-6. **Verified expectations**: every number in a problem file was checked on the sandbox with a throwaway aggregation. The owner re-checks it with the module's own pipeline, and the integration tests assert it.
+## Rules for every query
 
-## Data Baseline
+1. **One simple pipeline per query**: P1 to P3 read one collection (`$match`, `$group`, `$project`, `$sort`); P4 to P6 add one `$lookup` (and `$unwind`). No query joins more than two collections.
+2. **Read only**: the runner refuses `$out` and `$merge`.
+3. **The statistics are computed in the pipeline** (`$sum`, `$avg`, `$round`, `$cond`); there is no analysis code outside the query file.
+4. **Deterministic order**: every `$sort` has a tie-breaker.
+5. **Verified expectations**: every number in the briefs was checked on the loaded sandbox; for the implemented queries `ie6700-mongo run` checks it again every time.
 
-The expected numbers were verified on the sandbox on 2026-12-02 (after `mongo/reset.sh --load`, the 14 collections of `seattle_marketplace`, 720 documents). If the seed data changes, the expected numbers in the problem files must be updated as well.
+## Data baseline
+
+The expected numbers were verified on 2026-12-03 after `ie6700-mongo load` (5 collections of `seattle_marketplace`, 43 documents). If the seed data changes, the `expect` blocks must be updated as well.

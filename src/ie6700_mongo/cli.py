@@ -1,4 +1,4 @@
-"""Command-line interface: ``ie6700-mongo load | status | check``.
+"""Command-line interface: ``ie6700-mongo load | status | run``.
 
 Exit status: 0 success, 1 a database, connection, load or verification failure,
 2 a usage or configuration problem. Progress and diagnostics go to standard
@@ -17,11 +17,11 @@ from pymongo import MongoClient
 from pymongo.errors import PyMongoError
 
 from . import __version__, db
-from .checks import CheckResult, failing, run_checks
 from .config import ConfigError, Settings, load_settings
 from .loader import NotEmptyDatabaseError, load
 from .paths import SeedFilesError, seed_dir
-from .render import FORMATS, ResultSet, configure_stdio, render_results, write_text
+from .queries import QueryFileError, column_order, find_query_files, load_query_file, run_file
+from .render import FORMATS, ResultSet, configure_stdio, render_results, table_text, write_text
 
 EXIT_OK = 0
 EXIT_FAILURE = 1
@@ -31,19 +31,19 @@ EXIT_USAGE = 2
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="ie6700-mongo",
-        description="Load, check and practise on the IE6700 course MongoDB database.",
+        description="Load and inspect the IE6700 course MongoDB database.",
     )
     parser.add_argument("--version", action="version", version=f"ie6700-mongo {__version__}")
     commands = parser.add_subparsers(dest="command", metavar="COMMAND", required=True)
 
     commands.add_parser(
         "load",
-        help="create the 14 collections and insert the seed data into an empty database",
+        help="insert the seed data (5 collections) into an empty database",
     )
     status = commands.add_parser("status", help="show the server version and the document count per collection")
     _add_format(status)
-    check = commands.add_parser("check", help="run the 14 data-health checks (read-only)")
-    _add_format(check)
+    run = commands.add_parser("run", help="run query files (YAML) and check their expected results")
+    run.add_argument("path", help="a query file, or a folder such as queries/")
     return parser
 
 
@@ -71,6 +71,13 @@ def main(
         return int(exc.code or 0)
 
     out, err = sys.stdout, sys.stderr
+    if args.command == "run":  # read the query files first: a bad file needs no connection
+        try:
+            for file in find_query_files(args.path):
+                load_query_file(file)
+        except QueryFileError as exc:
+            _error(err, None, str(exc), usage=True)
+            return EXIT_USAGE
     try:
         settings = load_settings(environ=environ, cwd=cwd, repo_root=repo_root)
     except ConfigError as exc:
@@ -109,8 +116,8 @@ def _dispatch(
         return cmd_load(settings, client, version, err)
     if command == "status":
         return cmd_status(settings, client, version, args.format, out, err)
-    if command == "check":
-        return cmd_check(settings, client, version, args.format, out, err)
+    if command == "run":
+        return cmd_run(settings, client, args.path, out, err)
     raise AssertionError(f"unhandled command: {command}")
 
 
@@ -157,35 +164,35 @@ def cmd_status(
     return EXIT_OK
 
 
-def cmd_check(
-    settings: Settings,
-    client: MongoClient,
-    version: str,
-    fmt: str,
-    out: TextIO,
-    err: TextIO,
-) -> int:
+def cmd_run(settings: Settings, client: MongoClient, path: str, out: TextIO, err: TextIO) -> int:
     database = db.course_database(client, settings)
-    counts = db.collection_counts(database)
-    if db.is_empty(counts):
+    if db.is_empty(db.collection_counts(database)):
         _error(err, settings, f"The database {settings.database} is empty. Run ie6700-mongo load first.")
         return EXIT_FAILURE
+    passed = failed = 0
+    for file in find_query_files(path):
+        query, rows, checks = run_file(database, file)
+        write_text(out, f"== {query['id']} {query['title']} ({query['collection']}; reads {', '.join(query.get('uses', [query['collection']]))})\n")
+        columns = column_order(query, rows)
+        write_text(out, table_text(columns, [[_cell(row.get(c)) for c in columns] for row in rows]) + "\n\n")
+        for ok, text in checks:
+            write_text(out, f"  {'PASS' if ok else 'FAIL'}  {text}\n")
+        write_text(out, "\n")
+        if all(ok for ok, _ in checks):
+            passed += 1
+        else:
+            failed += 1
+    write_text(out, f"Queries: {passed} passed, {failed} failed.\n")
+    return EXIT_OK if failed == 0 else EXIT_FAILURE
 
-    results: list[CheckResult] = run_checks(database)
-    table = ResultSet(
-        heading="Data-health checks",
-        columns=("check", "violations", "result"),
-        rows=tuple((r.name, r.violations, "PASS" if r.passed else "FAIL") for r in results),
-    )
-    render_results([table], fmt, out)
-    bad = failing(results)
-    summary = f"Data-health checks: {len(results) - len(bad)} passed, {len(bad)} failed of {len(results)}."
-    _log(out if fmt == "table" else err, summary)
-    if not bad:
-        return EXIT_OK
-    for result in bad:
-        _log(err, f"FAIL: {result.name} ({result.violations} document(s))")
-    return EXIT_FAILURE
+
+def _cell(value):
+    """Decimal128 is shown as its number, a list as comma-separated text."""
+    if hasattr(value, "to_decimal"):
+        return value.to_decimal()
+    if isinstance(value, list):
+        return ", ".join(str(v) for v in value)
+    return value
 
 
 def _log(stream: TextIO, message: str) -> None:
