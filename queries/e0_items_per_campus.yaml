@@ -1,0 +1,21 @@
+# E0 (worked example): how many items does each campus have, counted by the seller's campus?
+# Run it:  ie6700-mongo run queries/e0_items_per_campus.yaml
+id: E0
+title: Items per campus
+owner: example
+collection: items          # the collection the pipeline starts from
+uses: [items, users]       # all collections it reads
+pipeline:
+  - $lookup: {from: users, localField: sellerId, foreignField: _id, as: seller}   # join item -> seller
+  - $unwind: $seller                                                              # one seller per item
+  - $group: {_id: $seller.campus, items: {$sum: 1}}                               # count per campus
+  - $project: {_id: 0, campus: $_id, items: 1}
+  - $sort: {items: -1, campus: 1}
+expect:                    # what the result must be (checked by the runner)
+  count: 4                 # number of rows
+  rows:                    # first rows, in order; only the listed fields are compared
+    - {campus: Main Campus, items: 5}
+    - {campus: West Campus, items: 3}
+    - {campus: East Campus, items: 1}
+    - {campus: South Campus, items: 1}
+  sums: {items: 10}        # column totals

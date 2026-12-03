@@ -1,4 +1,4 @@
-"""Locate the seed folder that holds the 14 JSON files of the course data.
+"""Locate the seed folder that holds the 5 JSON files of the course data.
 
 The seed is ``mongo/seed`` in a source checkout. An installed package has no
 checkout around it, so the folder is found from the current working directory

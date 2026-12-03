@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   mongo-validation:
-    name: Load and check the course database (MongoDB 8.0)
+    name: Load the course database (MongoDB 8.0)
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -62,8 +62,8 @@ jobs:
       - name: Show the collection counts
         run: .venv/bin/ie6700-mongo status
 
-      - name: Run the data-health checks
-        run: .venv/bin/ie6700-mongo check
+      - name: Run the query files and check their results
+        run: .venv/bin/ie6700-mongo run queries/
 
       - name: Assert the integration tests
         run: .venv/bin/python -m pytest tests/integration -v

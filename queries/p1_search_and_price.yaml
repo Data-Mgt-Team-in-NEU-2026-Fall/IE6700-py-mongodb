@@ -1,0 +1,18 @@
+# P1 (Kun Yu): which items can a buyer still buy, cheapest first? One collection.
+id: P1
+title: Available item search and price overview
+owner: Kun Yu
+collection: items
+uses: [items]
+pipeline:
+  - $match: {status: AVAILABLE}                                  # only items that can still be bought
+  - $project: {_id: 0, itemId: $_id, title: 1, price: $askingPrice, category: 1, tags: 1}
+  - $sort: {price: 1, itemId: 1}                                 # cheapest first; itemId breaks ties
+expect:
+  count: 4
+  rows:
+    - {itemId: 29, title: USB-C hub, price: "18.00", category: Computers}
+    - {itemId: 30, title: Graphing calculator, price: "50.00", category: Textbooks}
+    - {itemId: 19, title: "Camping tent, 2 person", price: "65.00", category: Sports & Outdoors}
+    - {itemId: 31, title: Gaming chair, price: "70.00", category: Furniture, tags: [Free campus pickup]}
+  sums: {price: "203.00"}
