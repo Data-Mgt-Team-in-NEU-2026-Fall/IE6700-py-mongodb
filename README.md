@@ -8,11 +8,10 @@ The course requirement: an application in Python that connects to the database, 
 
 `ie6700-mongo` is a small Python tool for the Seattle campus marketplace database:
 
-- `load` creates the `seattle_marketplace` database (14 collections, with validators and indexes) from the seed in `mongo/seed/` and refuses to run on a database that already holds data.
+- `load` creates the `seattle_marketplace` database (5 collections, 43 documents) from the seed in `mongo/seed/` and refuses to run on a database that already holds data.
 - `status` prints the server version and the document count of each collection.
-- `check` runs the 14 data-health checks (read-only) and prints a PASS/FAIL table.
 
-The database design is in [docs/DocumentModel.md](docs/DocumentModel.md): the 23 MySQL tables become 14 collections.
+The database design is in [docs/DocumentModel.md](docs/DocumentModel.md): a small subset of the MySQL project: 5 collections with 7 to 10 documents each.
 
 It needs Python 3.10 or later and either a local MongoDB 6.0 or later or the Docker sandbox in this repository. The Docker sandbox runs MongoDB 8.0.
 
@@ -58,7 +57,7 @@ Settings come from the environment or from a `.env` file in the working director
 | --- | --- | --- |
 | `MONGODB_URI` | none (required) | `mongodb://user:password@host:port/?authSource=admin`. Only `mongodb://` is supported (not `mongodb+srv://`). |
 | `MONGODB_DATABASE` | `seattle_marketplace` | The course database. Letters, digits and underscores only. |
-| `IE6700_SEED_DIR` | `mongo/seed` in the repository | Folder with the 14 seed files, for example in the Docker image. |
+| `IE6700_SEED_DIR` | `mongo/seed` in the repository | Folder with the 5 seed files, for example in the Docker image. |
 
 Percent-encode special characters in the password (for example `@` as `%40`). The password is always shown as `***` in messages.
 
@@ -82,9 +81,9 @@ The helper scripts `mongo/reset.sh` and `mongo/db.sh` wrap these commands. See [
 ## Usage
 
 ```bash
-ie6700-mongo load                       # create the 14 collections and insert the seed (empty database only)
+ie6700-mongo load                       # insert the seed into the 5 collections (empty database only)
 ie6700-mongo status                     # server version and document count per collection
-ie6700-mongo check                      # 14 data-health checks; exit 1 when one fails
+ie6700-mongo run queries/               # run the query files and check their results
 ie6700-mongo status --format json       # table (default), csv or json; data only on stdout for csv and json
 ie6700-mongo --help
 ```
@@ -98,24 +97,27 @@ A fresh sandbox is empty. Load the seed once with `ie6700-mongo load` (or `mongo
 | Status | Meaning |
 | --- | --- |
 | 0 | Success |
-| 1 | A database, connection, load or verification failure (for example an empty database for `status`, or a failed check) |
-| 2 | A usage or configuration problem (unknown command, bad option, missing `MONGODB_URI`) |
-| 3 | An analysis problem is not implemented yet (the problem modules until they are solved) |
+| 1 | A database, connection or load failure, or a query whose result differs from `expect` |
+| 2 | A usage or configuration problem (unknown command, bad option, missing `MONGODB_URI`, a query file with a mistake) |
 
-## Problems
+## Queries
 
-The course problems are described in [docs/problems/](docs/problems/README.md). Each problem is one aggregation plus Python analysis in `src/ie6700_mongo/analytics/`:
+The course queries are files in [queries/](queries/): each holds one MongoDB aggregation pipeline and the result it must give. `ie6700-mongo run` executes them and checks the result (see [docs/problems/](docs/problems/README.md)):
 
-- [GUIDE.md](docs/problems/GUIDE.md) explains the steps, the module pattern and the checklist.
-- [EXAMPLE.md](docs/problems/EXAMPLE.md) describes the worked example: `python -m ie6700_mongo.analytics.example_campus_items`.
-- The six problems P1 to P6 start as stubs that exit with status 3 until they are implemented.
+```bash
+ie6700-mongo run queries/                          # all query files (E0, P1 and P4 so far)
+ie6700-mongo run queries/p1_search_and_price.yaml  # one query
+```
+
+- [GUIDE.md](docs/problems/GUIDE.md) explains how to write and check a query file.
+- [EXAMPLE.md](docs/problems/EXAMPLE.md) describes the worked example.
+- [docs/Submission.md](docs/Submission.md) is the course submission: cover page, implementation details, queries and results. P2, P3, P5 and P6 are open (see `docs/problems/`).
 
 ## Tests
 
 ```bash
 python -m pytest tests                  # unit tests; integration tests are skipped without MONGODB_URI
 python -m pytest tests/integration -v   # needs the loaded sandbox or a loaded database
-python -m pytest -m problems            # the open problem tests; they fail until each problem is implemented
 ```
 
 ## Troubleshooting
@@ -131,7 +133,7 @@ python -m pytest -m problems            # the open problem tests; they fail unti
 
 ## Documentation
 
-- [docs/DocumentModel.md](docs/DocumentModel.md): the document model and the mapping from the 23 MySQL tables.
+- [docs/DocumentModel.md](docs/DocumentModel.md): the 5 collections and their fields.
 - [mongo/README.md](mongo/README.md): the sandbox, its ports and credentials, and the helper scripts.
 - [docs/problems/](docs/problems/README.md): the six problems, the guide and the worked example.
 

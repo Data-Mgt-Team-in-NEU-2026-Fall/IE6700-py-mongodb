@@ -1,1335 +1,163 @@
 [
   {
-    "_id": 1,
-    "title": "Dell XPS 13 laptop",
-    "description": "Dell XPS 13 laptop in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "420.00"
-    },
-    "listingDate": {
-      "$date": "2026-02-10T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Dell",
-    "model": "XPS 13 9310",
-    "condition": "GOOD",
-    "yearAcquired": 2021,
-    "categoryId": 2,
-    "sellerId": 29,
-    "photos": [
-      {
-        "photoId": 1,
-        "photoURL": "https://example.com/photos/item-1-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 2,
-        "photoURL": "https://example.com/photos/item-1-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Like new"
-    ]
-  },
-  {
-    "_id": 2,
-    "title": "27-inch 4K monitor",
-    "description": "27-inch 4K monitor in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "150.00"
-    },
-    "listingDate": {
-      "$date": "2026-02-19T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "LG",
-    "model": "27UK850",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2022,
-    "categoryId": 2,
-    "sellerId": 23,
-    "photos": [
-      {
-        "photoId": 3,
-        "photoURL": "https://example.com/photos/item-2-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 4,
-        "photoURL": "https://example.com/photos/item-2-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 5,
-        "photoURL": "https://example.com/photos/item-2-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Like new",
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 3,
-    "title": "Mechanical keyboard",
-    "description": "Mechanical keyboard in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "45.00"
-    },
-    "listingDate": {
-      "$date": "2026-08-25T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Keychron",
-    "model": "K2",
-    "condition": "GOOD",
-    "yearAcquired": 2022,
-    "categoryId": 2,
-    "sellerId": 16,
-    "photos": [
-      {
-        "photoId": 6,
-        "photoURL": "https://example.com/photos/item-3-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Free campus pickup"
-    ]
-  },
-  {
     "_id": 4,
     "title": "Wireless mouse",
-    "description": "Wireless mouse in fair condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "15.00"
     },
+    "status": "SOLD",
+    "category": "Computers",
+    "sellerId": 12,
+    "tags": [
+      "Student deal"
+    ],
     "listingDate": {
       "$date": "2026-10-13T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Logitech",
-    "model": "MX Anywhere 2",
-    "condition": "FAIR",
-    "yearAcquired": 2020,
-    "categoryId": 2,
-    "sellerId": 12,
-    "photos": [
-      {
-        "photoId": 7,
-        "photoURL": "https://example.com/photos/item-4-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 8,
-        "photoURL": "https://example.com/photos/item-4-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Student deal"
-    ]
-  },
-  {
-    "_id": 5,
-    "title": "Noise-cancelling headphones",
-    "description": "Noise-cancelling headphones in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "110.00"
-    },
-    "listingDate": {
-      "$date": "2026-10-03T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Sony",
-    "model": "WH-1000XM4",
-    "condition": "GOOD",
-    "yearAcquired": 2021,
-    "categoryId": 3,
-    "sellerId": 29,
-    "photos": [
-      {
-        "photoId": 9,
-        "photoURL": "https://example.com/photos/item-5-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 10,
-        "photoURL": "https://example.com/photos/item-5-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 11,
-        "photoURL": "https://example.com/photos/item-5-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Like new",
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 6,
-    "title": "Bluetooth speaker",
-    "description": "Bluetooth speaker in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "30.00"
-    },
-    "listingDate": {
-      "$date": "2025-12-26T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "JBL",
-    "model": "Flip 5",
-    "condition": "GOOD",
-    "yearAcquired": 2020,
-    "categoryId": 3,
-    "sellerId": 23,
-    "photos": [
-      {
-        "photoId": 12,
-        "photoURL": "https://example.com/photos/item-6-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 7,
-    "title": "Standing desk frame",
-    "description": "Standing desk frame in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "120.00"
-    },
-    "listingDate": {
-      "$date": "2026-01-02T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "FlexiSpot",
-    "model": "E7",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2023,
-    "categoryId": 4,
-    "sellerId": 22,
-    "photos": [
-      {
-        "photoId": 13,
-        "photoURL": "https://example.com/photos/item-7-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 14,
-        "photoURL": "https://example.com/photos/item-7-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Like new",
-      "Free campus pickup"
-    ]
-  },
-  {
-    "_id": 8,
-    "title": "Ergonomic office chair",
-    "description": "Ergonomic office chair in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "85.00"
-    },
-    "listingDate": {
-      "$date": "2026-04-10T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Herman Miller",
-    "model": "Sayl",
-    "condition": "GOOD",
-    "yearAcquired": 2019,
-    "categoryId": 4,
-    "sellerId": 4,
-    "photos": [
-      {
-        "photoId": 15,
-        "photoURL": "https://example.com/photos/item-8-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 16,
-        "photoURL": "https://example.com/photos/item-8-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 17,
-        "photoURL": "https://example.com/photos/item-8-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Student deal"
-    ]
+    }
   },
   {
     "_id": 9,
     "title": "Bookshelf, 5 shelves",
-    "description": "Bookshelf, 5 shelves in fair condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "35.00"
     },
+    "status": "SOLD",
+    "category": "Furniture",
+    "sellerId": 1,
+    "tags": [
+      "Like new"
+    ],
     "listingDate": {
       "$date": "2026-03-15T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "IKEA",
-    "model": "Billy",
-    "condition": "FAIR",
-    "yearAcquired": 2018,
-    "categoryId": 4,
-    "sellerId": 1,
-    "photos": [
-      {
-        "photoId": 18,
-        "photoURL": "https://example.com/photos/item-9-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Like new"
-    ]
-  },
-  {
-    "_id": 10,
-    "title": "Calculus textbook, 9th ed.",
-    "description": "Calculus textbook, 9th ed. in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "40.00"
-    },
-    "listingDate": {
-      "$date": "2026-02-05T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Cengage",
-    "model": "Stewart",
-    "condition": "GOOD",
-    "yearAcquired": 2023,
-    "categoryId": 5,
-    "sellerId": 3,
-    "photos": [
-      {
-        "photoId": 19,
-        "photoURL": "https://example.com/photos/item-10-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 20,
-        "photoURL": "https://example.com/photos/item-10-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 11,
-    "title": "Database Systems textbook",
-    "description": "Database Systems textbook in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "55.00"
-    },
-    "listingDate": {
-      "$date": "2026-05-17T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Pearson",
-    "model": "Elmasri",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2024,
-    "categoryId": 5,
-    "sellerId": 25,
-    "photos": [
-      {
-        "photoId": 21,
-        "photoURL": "https://example.com/photos/item-11-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 22,
-        "photoURL": "https://example.com/photos/item-11-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 23,
-        "photoURL": "https://example.com/photos/item-11-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Like new",
-      "Free campus pickup"
-    ]
-  },
-  {
-    "_id": 12,
-    "title": "Organic chemistry model kit",
-    "description": "Organic chemistry model kit in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "12.00"
-    },
-    "listingDate": {
-      "$date": "2025-12-25T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": null,
-    "model": null,
-    "condition": "GOOD",
-    "yearAcquired": 2023,
-    "categoryId": 5,
-    "sellerId": 18,
-    "photos": [
-      {
-        "photoId": 24,
-        "photoURL": "https://example.com/photos/item-12-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Student deal"
-    ]
-  },
-  {
-    "_id": 13,
-    "title": "Down winter jacket",
-    "description": "Down winter jacket in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "70.00"
-    },
-    "listingDate": {
-      "$date": "2026-02-15T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Patagonia",
-    "model": "Down Sweater",
-    "condition": "GOOD",
-    "yearAcquired": 2021,
-    "categoryId": 6,
-    "sellerId": 17,
-    "photos": [
-      {
-        "photoId": 25,
-        "photoURL": "https://example.com/photos/item-13-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 26,
-        "photoURL": "https://example.com/photos/item-13-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Like new"
-    ]
-  },
-  {
-    "_id": 14,
-    "title": "Waterproof hiking boots",
-    "description": "Waterproof hiking boots in fair condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "60.00"
-    },
-    "listingDate": {
-      "$date": "2026-07-04T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Merrell",
-    "model": "Moab 3",
-    "condition": "FAIR",
-    "yearAcquired": 2021,
-    "categoryId": 6,
-    "sellerId": 21,
-    "photos": [
-      {
-        "photoId": 27,
-        "photoURL": "https://example.com/photos/item-14-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 28,
-        "photoURL": "https://example.com/photos/item-14-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 29,
-        "photoURL": "https://example.com/photos/item-14-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 15,
-    "title": "Backpack 30L",
-    "description": "Backpack 30L in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "25.00"
-    },
-    "listingDate": {
-      "$date": "2026-07-13T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Osprey",
-    "model": "Daylite",
-    "condition": "GOOD",
-    "yearAcquired": 2022,
-    "categoryId": 6,
-    "sellerId": 27,
-    "photos": [
-      {
-        "photoId": 30,
-        "photoURL": "https://example.com/photos/item-15-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Negotiable",
-      "Free campus pickup"
-    ]
-  },
-  {
-    "_id": 16,
-    "title": "Road bike, 54cm",
-    "description": "Road bike, 54cm in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "280.00"
-    },
-    "listingDate": {
-      "$date": "2026-03-11T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Trek",
-    "model": "Domane AL 2",
-    "condition": "GOOD",
-    "yearAcquired": 2019,
-    "categoryId": 8,
-    "sellerId": 11,
-    "photos": [
-      {
-        "photoId": 31,
-        "photoURL": "https://example.com/photos/item-16-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 32,
-        "photoURL": "https://example.com/photos/item-16-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Student deal"
-    ]
-  },
-  {
-    "_id": 17,
-    "title": "Bike helmet",
-    "description": "Bike helmet in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "listingDate": {
-      "$date": "2026-06-23T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Giro",
-    "model": "Register",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2023,
-    "categoryId": 8,
-    "sellerId": 27,
-    "photos": [
-      {
-        "photoId": 33,
-        "photoURL": "https://example.com/photos/item-17-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 34,
-        "photoURL": "https://example.com/photos/item-17-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 35,
-        "photoURL": "https://example.com/photos/item-17-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Like new"
-    ]
+    }
   },
   {
     "_id": 18,
     "title": "Rain jacket",
-    "description": "Rain jacket in good condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "45.00"
     },
-    "listingDate": {
-      "$date": "2026-10-21T00:00:00Z"
-    },
     "status": "RESERVED",
-    "brand": "Columbia",
-    "model": "Watertight II",
-    "condition": "GOOD",
-    "yearAcquired": 2022,
-    "categoryId": 7,
+    "category": "Sports & Outdoors",
     "sellerId": 12,
-    "photos": [
-      {
-        "photoId": 36,
-        "photoURL": "https://example.com/photos/item-18-1.jpg",
-        "displayOrder": 1
-      }
-    ],
     "tags": [
       "Negotiable"
-    ]
+    ],
+    "listingDate": {
+      "$date": "2026-10-21T00:00:00Z"
+    }
   },
   {
     "_id": 19,
     "title": "Camping tent, 2 person",
-    "description": "Camping tent, 2 person in good condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "65.00"
     },
-    "listingDate": {
-      "$date": "2026-09-03T00:00:00Z"
-    },
     "status": "AVAILABLE",
-    "brand": "REI",
-    "model": "Half Dome 2",
-    "condition": "GOOD",
-    "yearAcquired": 2020,
-    "categoryId": 7,
+    "category": "Sports & Outdoors",
     "sellerId": 20,
-    "photos": [
-      {
-        "photoId": 37,
-        "photoURL": "https://example.com/photos/item-19-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 38,
-        "photoURL": "https://example.com/photos/item-19-2.jpg",
-        "displayOrder": 2
-      }
-    ],
     "tags": [
       "Free campus pickup"
-    ]
+    ],
+    "listingDate": {
+      "$date": "2026-09-03T00:00:00Z"
+    }
   },
   {
     "_id": 20,
     "title": "Yoga mat",
-    "description": "Yoga mat in fair condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "10.00"
     },
-    "listingDate": {
-      "$date": "2026-10-07T00:00:00Z"
-    },
     "status": "SOLD",
-    "brand": "Manduka",
-    "model": "PRO",
-    "condition": "FAIR",
-    "yearAcquired": 2021,
-    "categoryId": 7,
+    "category": "Sports & Outdoors",
     "sellerId": 12,
-    "photos": [
-      {
-        "photoId": 39,
-        "photoURL": "https://example.com/photos/item-20-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 40,
-        "photoURL": "https://example.com/photos/item-20-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 41,
-        "photoURL": "https://example.com/photos/item-20-3.jpg",
-        "displayOrder": 3
-      }
-    ],
     "tags": [
       "Student deal",
       "Negotiable"
-    ]
+    ],
+    "listingDate": {
+      "$date": "2026-10-07T00:00:00Z"
+    }
   },
   {
     "_id": 21,
     "title": "Rice cooker",
-    "description": "Rice cooker in good condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "25.00"
     },
-    "listingDate": {
-      "$date": "2026-07-17T00:00:00Z"
-    },
     "status": "SOLD",
-    "brand": "Zojirushi",
-    "model": "NS-TSC10",
-    "condition": "GOOD",
-    "yearAcquired": 2021,
-    "categoryId": 9,
+    "category": "Kitchen & Dorm",
     "sellerId": 22,
-    "photos": [
-      {
-        "photoId": 42,
-        "photoURL": "https://example.com/photos/item-21-1.jpg",
-        "displayOrder": 1
-      }
-    ],
     "tags": [
       "Like new"
-    ]
-  },
-  {
-    "_id": 22,
-    "title": "Electric kettle",
-    "description": "Electric kettle in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "15.00"
-    },
-    "listingDate": {
-      "$date": "2026-02-08T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Cuisinart",
-    "model": "CPK-17",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2023,
-    "categoryId": 9,
-    "sellerId": 10,
-    "photos": [
-      {
-        "photoId": 43,
-        "photoURL": "https://example.com/photos/item-22-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 44,
-        "photoURL": "https://example.com/photos/item-22-2.jpg",
-        "displayOrder": 2
-      }
     ],
-    "tags": [
-      "Like new",
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 23,
-    "title": "Mini fridge",
-    "description": "Mini fridge in fair condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "60.00"
-    },
-    "listingDate": {
-      "$date": "2026-02-01T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Midea",
-    "model": "WHS-65LB1",
-    "condition": "FAIR",
-    "yearAcquired": 2020,
-    "categoryId": 9,
-    "sellerId": 5,
-    "photos": [
-      {
-        "photoId": 45,
-        "photoURL": "https://example.com/photos/item-23-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 46,
-        "photoURL": "https://example.com/photos/item-23-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 47,
-        "photoURL": "https://example.com/photos/item-23-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Free campus pickup"
-    ]
-  },
-  {
-    "_id": 24,
-    "title": "Desk lamp",
-    "description": "Desk lamp in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "10.00"
-    },
     "listingDate": {
       "$date": "2026-07-17T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "IKEA",
-    "model": "Tertial",
-    "condition": "GOOD",
-    "yearAcquired": 2022,
-    "categoryId": 9,
-    "sellerId": 4,
-    "photos": [
-      {
-        "photoId": 48,
-        "photoURL": "https://example.com/photos/item-24-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Student deal"
-    ]
-  },
-  {
-    "_id": 25,
-    "title": "Microwave oven",
-    "description": "Microwave oven in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "35.00"
-    },
-    "listingDate": {
-      "$date": "2026-10-11T00:00:00Z"
-    },
-    "status": "SOLD",
-    "brand": "Panasonic",
-    "model": "NN-SN686S",
-    "condition": "GOOD",
-    "yearAcquired": 2019,
-    "categoryId": 9,
-    "sellerId": 27,
-    "photos": [
-      {
-        "photoId": 49,
-        "photoURL": "https://example.com/photos/item-25-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 50,
-        "photoURL": "https://example.com/photos/item-25-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Like new",
-      "Negotiable"
-    ]
+    }
   },
   {
     "_id": 26,
     "title": "iPad 9th generation",
-    "description": "iPad 9th generation in good condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "230.00"
     },
-    "listingDate": {
-      "$date": "2026-07-17T00:00:00Z"
-    },
     "status": "RESERVED",
-    "brand": "Apple",
-    "model": "iPad 9",
-    "condition": "GOOD",
-    "yearAcquired": 2022,
-    "categoryId": 1,
+    "category": "Electronics",
     "sellerId": 1,
-    "photos": [
-      {
-        "photoId": 51,
-        "photoURL": "https://example.com/photos/item-26-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 52,
-        "photoURL": "https://example.com/photos/item-26-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 53,
-        "photoURL": "https://example.com/photos/item-26-3.jpg",
-        "displayOrder": 3
-      }
-    ],
     "tags": [
       "Negotiable"
-    ]
-  },
-  {
-    "_id": 27,
-    "title": "Phone charging stand",
-    "description": "Phone charging stand in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "8.00"
-    },
-    "listingDate": {
-      "$date": "2026-07-30T00:00:00Z"
-    },
-    "status": "RESERVED",
-    "brand": "Anker",
-    "model": "PowerWave",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2023,
-    "categoryId": 1,
-    "sellerId": 9,
-    "photos": [
-      {
-        "photoId": 54,
-        "photoURL": "https://example.com/photos/item-27-1.jpg",
-        "displayOrder": 1
-      }
     ],
-    "tags": [
-      "Like new",
-      "Free campus pickup"
-    ]
-  },
-  {
-    "_id": 28,
-    "title": "Webcam 1080p",
-    "description": "Webcam 1080p in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "20.00"
-    },
     "listingDate": {
-      "$date": "2026-08-12T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "Logitech",
-    "model": "C920",
-    "condition": "GOOD",
-    "yearAcquired": 2021,
-    "categoryId": 2,
-    "sellerId": 19,
-    "photos": [
-      {
-        "photoId": 55,
-        "photoURL": "https://example.com/photos/item-28-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 56,
-        "photoURL": "https://example.com/photos/item-28-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Student deal"
-    ]
+      "$date": "2026-07-17T00:00:00Z"
+    }
   },
   {
     "_id": 29,
     "title": "USB-C hub",
-    "description": "USB-C hub in like new condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "18.00"
     },
-    "listingDate": {
-      "$date": "2026-08-25T00:00:00Z"
-    },
     "status": "AVAILABLE",
-    "brand": "Anker",
-    "model": "PowerExpand 7-in-1",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2023,
-    "categoryId": 2,
+    "category": "Computers",
     "sellerId": 26,
-    "photos": [
-      {
-        "photoId": 57,
-        "photoURL": "https://example.com/photos/item-29-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 58,
-        "photoURL": "https://example.com/photos/item-29-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 59,
-        "photoURL": "https://example.com/photos/item-29-3.jpg",
-        "displayOrder": 3
-      }
-    ],
     "tags": [
       "Like new"
-    ]
+    ],
+    "listingDate": {
+      "$date": "2026-08-25T00:00:00Z"
+    }
   },
   {
     "_id": 30,
     "title": "Graphing calculator",
-    "description": "Graphing calculator in good condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "50.00"
     },
-    "listingDate": {
-      "$date": "2026-09-07T00:00:00Z"
-    },
     "status": "AVAILABLE",
-    "brand": "Texas Instruments",
-    "model": "TI-84 Plus CE",
-    "condition": "GOOD",
-    "yearAcquired": 2022,
-    "categoryId": 5,
+    "category": "Textbooks",
     "sellerId": 3,
-    "photos": [
-      {
-        "photoId": 60,
-        "photoURL": "https://example.com/photos/item-30-1.jpg",
-        "displayOrder": 1
-      }
-    ],
     "tags": [
       "Negotiable"
-    ]
+    ],
+    "listingDate": {
+      "$date": "2026-09-07T00:00:00Z"
+    }
   },
   {
     "_id": 31,
     "title": "Gaming chair",
-    "description": "Gaming chair in fair condition. Pickup on campus.",
     "askingPrice": {
       "$numberDecimal": "70.00"
     },
+    "status": "AVAILABLE",
+    "category": "Furniture",
+    "sellerId": 12,
+    "tags": [
+      "Free campus pickup"
+    ],
     "listingDate": {
       "$date": "2026-03-04T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "Secretlab",
-    "model": "Titan",
-    "condition": "FAIR",
-    "yearAcquired": 2020,
-    "categoryId": 4,
-    "sellerId": 12,
-    "photos": [
-      {
-        "photoId": 61,
-        "photoURL": "https://example.com/photos/item-31-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 62,
-        "photoURL": "https://example.com/photos/item-31-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Free campus pickup"
-    ]
-  },
-  {
-    "_id": 32,
-    "title": "Snowboard with bindings",
-    "description": "Snowboard with bindings in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "160.00"
-    },
-    "listingDate": {
-      "$date": "2026-03-17T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "Burton",
-    "model": "Custom",
-    "condition": "GOOD",
-    "yearAcquired": 2019,
-    "categoryId": 7,
-    "sellerId": 21,
-    "photos": [
-      {
-        "photoId": 63,
-        "photoURL": "https://example.com/photos/item-32-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 64,
-        "photoURL": "https://example.com/photos/item-32-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 65,
-        "photoURL": "https://example.com/photos/item-32-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Student deal"
-    ]
-  },
-  {
-    "_id": 33,
-    "title": "Acoustic guitar",
-    "description": "Acoustic guitar in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "95.00"
-    },
-    "listingDate": {
-      "$date": "2026-03-30T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "Yamaha",
-    "model": "FG800",
-    "condition": "GOOD",
-    "yearAcquired": 2020,
-    "categoryId": 10,
-    "sellerId": 28,
-    "photos": [
-      {
-        "photoId": 66,
-        "photoURL": "https://example.com/photos/item-33-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Like new"
-    ]
-  },
-  {
-    "_id": 34,
-    "title": "Full-length mirror",
-    "description": "Full-length mirror in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "18.00"
-    },
-    "listingDate": {
-      "$date": "2026-04-12T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "IKEA",
-    "model": "Stave",
-    "condition": "GOOD",
-    "yearAcquired": 2021,
-    "categoryId": 4,
-    "sellerId": 5,
-    "photos": [
-      {
-        "photoId": 67,
-        "photoURL": "https://example.com/photos/item-34-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 68,
-        "photoURL": "https://example.com/photos/item-34-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 35,
-    "title": "Whiteboard 36x24",
-    "description": "Whiteboard 36x24 in fair condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "22.00"
-    },
-    "listingDate": {
-      "$date": "2026-04-25T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "Quartet",
-    "model": "Basics",
-    "condition": "FAIR",
-    "yearAcquired": 2020,
-    "categoryId": 10,
-    "sellerId": 16,
-    "photos": [
-      {
-        "photoId": 69,
-        "photoURL": "https://example.com/photos/item-35-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 70,
-        "photoURL": "https://example.com/photos/item-35-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 71,
-        "photoURL": "https://example.com/photos/item-35-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Negotiable",
-      "Free campus pickup"
-    ]
-  },
-  {
-    "_id": 36,
-    "title": "Air purifier",
-    "description": "Air purifier in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "40.00"
-    },
-    "listingDate": {
-      "$date": "2026-05-08T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "Levoit",
-    "model": "Core 300",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2023,
-    "categoryId": 9,
-    "sellerId": 23,
-    "photos": [
-      {
-        "photoId": 72,
-        "photoURL": "https://example.com/photos/item-36-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Student deal",
-      "Like new"
-    ]
-  },
-  {
-    "_id": 37,
-    "title": "Lab coat, size M",
-    "description": "Lab coat, size M in good condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "8.00"
-    },
-    "listingDate": {
-      "$date": "2026-05-21T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": null,
-    "model": null,
-    "condition": "GOOD",
-    "yearAcquired": 2024,
-    "categoryId": 6,
-    "sellerId": 30,
-    "photos": [
-      {
-        "photoId": 73,
-        "photoURL": "https://example.com/photos/item-37-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 74,
-        "photoURL": "https://example.com/photos/item-37-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Like new"
-    ]
-  },
-  {
-    "_id": 38,
-    "title": "Portable monitor 15.6-inch",
-    "description": "Portable monitor 15.6-inch in like new condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "95.00"
-    },
-    "listingDate": {
-      "$date": "2026-06-03T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "ASUS",
-    "model": "ZenScreen MB16",
-    "condition": "LIKE_NEW",
-    "yearAcquired": 2023,
-    "categoryId": 2,
-    "sellerId": 7,
-    "photos": [
-      {
-        "photoId": 75,
-        "photoURL": "https://example.com/photos/item-38-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 76,
-        "photoURL": "https://example.com/photos/item-38-2.jpg",
-        "displayOrder": 2
-      },
-      {
-        "photoId": 77,
-        "photoURL": "https://example.com/photos/item-38-3.jpg",
-        "displayOrder": 3
-      }
-    ],
-    "tags": [
-      "Like new",
-      "Negotiable"
-    ]
-  },
-  {
-    "_id": 39,
-    "title": "Old CRT television",
-    "description": "Old CRT television in poor condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "0.00"
-    },
-    "listingDate": {
-      "$date": "2026-06-16T00:00:00Z"
-    },
-    "status": "AVAILABLE",
-    "brand": "Sony",
-    "model": "Trinitron",
-    "condition": "POOR",
-    "yearAcquired": 2002,
-    "categoryId": 1,
-    "sellerId": 18,
-    "photos": [
-      {
-        "photoId": 78,
-        "photoURL": "https://example.com/photos/item-39-1.jpg",
-        "displayOrder": 1
-      }
-    ],
-    "tags": [
-      "Needs repair"
-    ]
-  },
-  {
-    "_id": 40,
-    "title": "Folding bike",
-    "description": "Folding bike in fair condition. Pickup on campus.",
-    "askingPrice": {
-      "$numberDecimal": "140.00"
-    },
-    "listingDate": {
-      "$date": "2026-06-29T00:00:00Z"
-    },
-    "status": "REMOVED",
-    "brand": "Dahon",
-    "model": "Mu SL",
-    "condition": "FAIR",
-    "yearAcquired": 2018,
-    "categoryId": 8,
-    "sellerId": 25,
-    "photos": [
-      {
-        "photoId": 79,
-        "photoURL": "https://example.com/photos/item-40-1.jpg",
-        "displayOrder": 1
-      },
-      {
-        "photoId": 80,
-        "photoURL": "https://example.com/photos/item-40-2.jpg",
-        "displayOrder": 2
-      }
-    ],
-    "tags": [
-      "Student deal",
-      "Negotiable"
-    ]
+    }
   }
 ]

@@ -55,7 +55,7 @@ def course_database(client: MongoClient, settings: Settings) -> Database:
 
 
 def collection_counts(database: Database) -> list[tuple[str, int]]:
-    """Exact document count of each of the 14 course collections, in model order.
+    """Exact document count of each of the 5 course collections, in model order.
 
     Counting does not create a collection, so a missing one counts as 0.
     """

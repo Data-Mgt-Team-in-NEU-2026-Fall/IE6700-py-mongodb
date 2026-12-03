@@ -1,0 +1,20 @@
+# P4 (Kun Yu): for completed orders, how far below the asking price was the agreed price? Two collections.
+id: P4
+title: Completed orders versus asking price
+owner: Kun Yu
+collection: orders
+uses: [orders, items]
+pipeline:
+  - $match: {status: COMPLETED}
+  - $lookup: {from: items, localField: itemId, foreignField: _id, as: item}      # join order -> item
+  - $unwind: $item
+  - $project: {_id: 0, orderId: $_id, title: $item.title, asking: $item.askingPrice, agreed: $agreedPrice, difference: {$subtract: [$item.askingPrice, $agreedPrice]}}
+  - $sort: {orderId: 1}
+expect:
+  count: 4
+  rows:
+    - {orderId: 4, title: Wireless mouse, asking: "15.00", agreed: "15.00", difference: "0.00"}
+    - {orderId: 9, title: "Bookshelf, 5 shelves", asking: "35.00", agreed: "30.00", difference: "5.00"}
+    - {orderId: 20, title: Yoga mat, asking: "10.00", agreed: "10.00", difference: "0.00"}
+    - {orderId: 21, title: Rice cooker, asking: "25.00", agreed: "20.00", difference: "5.00"}
+  sums: {asking: "85.00", agreed: "75.00", difference: "10.00"}

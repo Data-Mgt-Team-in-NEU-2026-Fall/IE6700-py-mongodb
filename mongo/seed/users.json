@@ -4,584 +4,71 @@
     "firstName": "Leo",
     "lastName": "Zhang",
     "email": "leo.zhang1@example.edu",
-    "phone": "206-555-1001",
-    "birthDate": {
-      "$date": "1996-12-09T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-04-05T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 5,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
+    "campus": "West Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 2,
     "firstName": "Alex",
     "lastName": "Li",
     "email": "alex.li2@example.edu",
-    "phone": "206-555-1002",
-    "birthDate": {
-      "$date": "1999-04-17T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-01-18T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 5,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
+    "campus": "West Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 3,
     "firstName": "Liam",
     "lastName": "Fischer",
     "email": "liam.fischer3@example.edu",
-    "phone": "206-555-1003",
-    "birthDate": {
-      "$date": "1996-03-23T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2024-06-09T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 3,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
+    "campus": "South Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 4,
     "firstName": "Zoe",
     "lastName": "Dubois",
     "email": "zoe.dubois4@example.edu",
-    "phone": "206-555-1004",
-    "birthDate": {
-      "$date": "2001-10-09T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-12-15T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 4,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      4
-    ]
-  },
-  {
-    "_id": 5,
-    "firstName": "Max",
-    "lastName": "Park",
-    "email": "max.park5@example.edu",
-    "phone": "206-555-1005",
-    "birthDate": {
-      "$date": "1997-01-22T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-05-03T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
-  },
-  {
-    "_id": 6,
-    "firstName": "Henry",
-    "lastName": "Lee",
-    "email": "henry.lee6@example.edu",
-    "phone": "206-555-1006",
-    "birthDate": {
-      "$date": "1998-06-12T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-11-09T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      3
-    ]
-  },
-  {
-    "_id": 7,
-    "firstName": "Sophia",
-    "lastName": "Singh",
-    "email": "sophia.singh7@example.edu",
-    "phone": "206-555-1007",
-    "birthDate": {
-      "$date": "2002-05-21T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-09-08T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      4
-    ]
-  },
-  {
-    "_id": 8,
-    "firstName": "Owen",
-    "lastName": "Smith",
-    "email": "owen.smith8@example.edu",
-    "phone": "206-555-1008",
-    "birthDate": {
-      "$date": "1997-04-19T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-06-07T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 4,
-    "primaryRoleId": 5,
-    "roles": [
-      2,
-      5
-    ]
+    "campus": "East Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 9,
     "firstName": "Ava",
     "lastName": "Rossi",
     "email": "ava.rossi9@example.edu",
-    "phone": "206-555-1009",
-    "birthDate": {
-      "$date": "2004-09-09T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-10-14T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 3,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
-  },
-  {
-    "_id": 10,
-    "firstName": "Eli",
-    "lastName": "Kumar",
-    "email": "eli.kumar10@example.edu",
-    "phone": "206-555-1010",
-    "birthDate": {
-      "$date": "1997-01-28T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-03-21T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 4,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
-  },
-  {
-    "_id": 11,
-    "firstName": "Grace",
-    "lastName": "Singh",
-    "email": "grace.singh11@example.edu",
-    "phone": "206-555-1011",
-    "birthDate": {
-      "$date": "2004-05-18T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-11-24T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 5,
-    "primaryRoleId": 4,
-    "roles": [
-      4,
-      5
-    ]
+    "campus": "South Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 12,
     "firstName": "Sophia",
     "lastName": "Singh",
     "email": "sophia.singh12@example.edu",
-    "phone": "206-555-1012",
-    "birthDate": {
-      "$date": "1996-12-24T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2024-09-25T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 4,
-    "roles": [
-      4
-    ]
-  },
-  {
-    "_id": 13,
-    "firstName": "Eli",
-    "lastName": "Silva",
-    "email": "eli.silva13@example.edu",
-    "phone": "206-555-1013",
-    "birthDate": {
-      "$date": "1999-03-12T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-09-25T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
-  },
-  {
-    "_id": 14,
-    "firstName": "Lily",
-    "lastName": "Costa",
-    "email": "lily.costa14@example.edu",
-    "phone": "206-555-1014",
-    "birthDate": {
-      "$date": "2001-05-08T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-04-19T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 4,
-    "primaryRoleId": 3,
-    "roles": [
-      3,
-      5
-    ]
-  },
-  {
-    "_id": 15,
-    "firstName": "Ben",
-    "lastName": "Haddad",
-    "email": "ben.haddad15@example.edu",
-    "phone": "206-555-1015",
-    "birthDate": {
-      "$date": "1998-05-17T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-07-07T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 2,
-    "primaryRoleId": 5,
-    "roles": [
-      5
-    ]
-  },
-  {
-    "_id": 16,
-    "firstName": "Leo",
-    "lastName": "Lee",
-    "email": "leo.lee16@example.edu",
-    "phone": "206-555-1016",
-    "birthDate": {
-      "$date": "2003-09-15T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-04-08T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      3
-    ]
-  },
-  {
-    "_id": 17,
-    "firstName": "Alex",
-    "lastName": "Li",
-    "email": "alex.li17@example.edu",
-    "phone": "206-555-1017",
-    "birthDate": {
-      "$date": "1996-04-03T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-06-03T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 3,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      3
-    ]
-  },
-  {
-    "_id": 18,
-    "firstName": "Emma",
-    "lastName": "Costa",
-    "email": "emma.costa18@example.edu",
-    "phone": "206-555-1018",
-    "birthDate": {
-      "$date": "2005-10-16T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-08-26T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
-  },
-  {
-    "_id": 19,
-    "firstName": "Ruby",
-    "lastName": "Patel",
-    "email": "ruby.patel19@example.edu",
-    "phone": "206-555-1019",
-    "birthDate": {
-      "$date": "2003-12-02T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-11-21T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 4,
-    "primaryRoleId": 2,
-    "roles": [
-      2,
-      3
-    ]
+    "campus": "Main Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 20,
     "firstName": "Ivy",
     "lastName": "Singh",
     "email": "ivy.singh20@example.edu",
-    "phone": "206-555-1020",
-    "birthDate": {
-      "$date": "1998-07-06T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2024-08-08T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 5,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
-  },
-  {
-    "_id": 21,
-    "firstName": "Ivy",
-    "lastName": "Weber",
-    "email": "ivy.weber21@example.edu",
-    "phone": "206-555-1021",
-    "birthDate": {
-      "$date": "1996-02-25T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-03-14T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 2,
-    "primaryRoleId": 2,
-    "roles": [
-      1,
-      2
-    ]
+    "campus": "West Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 22,
     "firstName": "Owen",
     "lastName": "Smith",
     "email": "owen.smith22@example.edu",
-    "phone": "206-555-1022",
-    "birthDate": {
-      "$date": "2003-05-14T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-12-26T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 4,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      2
-    ]
-  },
-  {
-    "_id": 23,
-    "firstName": "Max",
-    "lastName": "Rossi",
-    "email": "max.rossi23@example.edu",
-    "phone": "206-555-1023",
-    "birthDate": {
-      "$date": "2004-01-24T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2024-01-02T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 5,
-    "primaryRoleId": 3,
-    "roles": [
-      1,
-      3
-    ]
-  },
-  {
-    "_id": 24,
-    "firstName": "Ella",
-    "lastName": "Kim",
-    "email": "ella.kim24@example.edu",
-    "phone": "206-555-1024",
-    "birthDate": {
-      "$date": "1997-10-03T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-04-13T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 5,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
-  },
-  {
-    "_id": 25,
-    "firstName": "Grace",
-    "lastName": "Li",
-    "email": "grace.li25@example.edu",
-    "phone": "206-555-1025",
-    "birthDate": {
-      "$date": "2002-11-19T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-09-11T00:00:00Z"
-    },
-    "accountStatus": "SUSPENDED",
-    "campusId": 3,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
+    "campus": "East Campus",
+    "accountStatus": "ACTIVE"
   },
   {
     "_id": 26,
     "firstName": "Chloe",
     "lastName": "Tanaka",
     "email": "chloe.tanaka26@example.edu",
-    "phone": "206-555-1026",
-    "birthDate": {
-      "$date": "2000-08-11T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-01-15T00:00:00Z"
-    },
-    "accountStatus": "SUSPENDED",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      4
-    ]
-  },
-  {
-    "_id": 27,
-    "firstName": "Ethan",
-    "lastName": "Costa",
-    "email": "ethan.costa27@example.edu",
-    "phone": "206-555-1027",
-    "birthDate": {
-      "$date": "2001-02-08T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2024-05-06T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 5,
-    "primaryRoleId": 2,
-    "roles": [
-      2
-    ]
-  },
-  {
-    "_id": 28,
-    "firstName": "Ivy",
-    "lastName": "Johnson",
-    "email": "ivy.johnson28@example.edu",
-    "phone": "206-555-1028",
-    "birthDate": {
-      "$date": "1997-03-09T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2023-02-24T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 3,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      4
-    ]
-  },
-  {
-    "_id": 29,
-    "firstName": "Noah",
-    "lastName": "Yamada",
-    "email": "noah.yamada29@example.edu",
-    "phone": "206-555-1029",
-    "birthDate": {
-      "$date": "2000-09-16T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2024-01-03T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 3,
-    "primaryRoleId": 1,
-    "roles": [
-      1,
-      3
-    ]
-  },
-  {
-    "_id": 30,
-    "firstName": "Leo",
-    "lastName": "Smith",
-    "email": "leo.smith30@example.edu",
-    "phone": "206-555-1030",
-    "birthDate": {
-      "$date": "1998-12-15T00:00:00Z"
-    },
-    "dateJoined": {
-      "$date": "2025-12-14T00:00:00Z"
-    },
-    "accountStatus": "ACTIVE",
-    "campusId": 1,
-    "primaryRoleId": 1,
-    "roles": [
-      1
-    ]
+    "campus": "Main Campus",
+    "accountStatus": "SUSPENDED"
   }
 ]

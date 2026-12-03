@@ -16,7 +16,7 @@ def run(capsys, argv, environ=None, tmp=None, monkeypatch=None):
 def test_help_lists_the_commands(capsys):
     assert cli.main(["--help"]) == 0
     text = capsys.readouterr().out
-    for command in ("load", "status", "check"):
+    for command in ("load", "status"):
         assert command in text
 
 
@@ -54,7 +54,7 @@ def test_unreachable_server_exits_1_and_hides_the_password(capsys, tmp_path, mon
 def test_old_server_exits_1_and_names_the_requirement(capsys, tmp_path, monkeypatch):
     monkeypatch.setattr(db, "server_version", lambda client: "4.4.29")
     environ = {"MONGODB_URI": "mongodb://root:pw@127.0.0.1:27018/?authSource=admin"}
-    code, _, err = run(capsys, ["check"], environ=environ, tmp=tmp_path)
+    code, _, err = run(capsys, ["status"], environ=environ, tmp=tmp_path)
     assert code == 1
     assert "4.4.29" in err
     assert "6.0" in err
