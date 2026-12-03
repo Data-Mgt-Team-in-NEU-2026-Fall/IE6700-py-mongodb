@@ -31,12 +31,11 @@ right-hand column work everywhere, including PowerShell and `cmd`.
 | Recreate and load the seed | `mongo/reset.sh --load` | the two commands above, then the load row below |
 | Load the seed into an empty database | `mongo/db.sh load` | `docker compose --profile app run --rm --no-deps -T app ie6700-mongo load` |
 | Server version and collection counts | `mongo/db.sh status` | `docker compose --profile app run --rm --no-deps -T app ie6700-mongo status` |
-| Run the 14 health checks (read-only) | `mongo/db.sh check` | `docker compose --profile app run --rm --no-deps -T app ie6700-mongo check` |
 | Open mongosh on the course database | `mongo/db.sh shell` | `docker compose exec mongo mongosh --quiet -u root -p ie6700_local_root --authenticationDatabase admin seattle_marketplace` |
 | Stop the server, keep the data | — | `docker compose stop mongo` |
 | Delete the data and stop the server | — | `docker compose down --volumes` (`mongo/reset.sh` deletes the data and starts the server again) |
 
-`status` and `check` also accept `--format table|csv|json` (for example
+`status` also accepts `--format table|csv|json` (for example
 `mongo/db.sh status --format json`). The other commands take no arguments.
 
 `mongo/reset.sh --help` and `mongo/db.sh --help` print the usage. An unknown

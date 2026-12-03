@@ -7,7 +7,6 @@ Usage: mongo/db.sh <command>
 
   load      Load the seed into an empty course database (runs ie6700-mongo load in the app container).
   status    Show the server version and the document count of each collection.
-  check     Run the 14 data-health checks (read-only; exit 1 when a check fails).
   shell     Open mongosh on the seattle_marketplace database.
 
 Start or recreate the server with mongo/reset.sh (add --load to load the data as well).
@@ -42,7 +41,7 @@ case "$command" in
       exit 2
     fi
     ;;
-  status|check)
+  status)
     ;;
   -h|--help|help)
     usage
@@ -59,10 +58,10 @@ case "$command" in
     require_running
     run_tool load
     ;;
-  status|check)
+  status)
     # Extra arguments (such as --format json) go to ie6700-mongo unchanged.
     require_running
-    run_tool "$command" "$@"
+    run_tool status "$@"
     ;;
   shell)
     require_running

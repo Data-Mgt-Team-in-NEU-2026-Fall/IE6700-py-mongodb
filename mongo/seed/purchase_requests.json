@@ -1,561 +1,122 @@
 [
   {
-    "_id": 1,
-    "purchaseRequestDate": {
-      "$date": "2026-02-16T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "380.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 18,
-    "itemId": 1
-  },
-  {
-    "_id": 2,
-    "purchaseRequestDate": {
-      "$date": "2026-02-25T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "135.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 10,
-    "itemId": 2
-  },
-  {
-    "_id": 3,
-    "purchaseRequestDate": {
-      "$date": "2026-08-31T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "40.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 4,
-    "itemId": 3
-  },
-  {
     "_id": 4,
+    "itemId": 4,
+    "buyerId": 22,
+    "offeredPrice": {
+      "$numberDecimal": "15.00"
+    },
     "purchaseRequestDate": {
       "$date": "2026-10-19T00:00:00Z"
     },
-    "offeredPrice": {
-      "$numberDecimal": "15.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 22,
-    "itemId": 4
-  },
-  {
-    "_id": 5,
-    "purchaseRequestDate": {
-      "$date": "2026-10-09T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "100.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 14,
-    "itemId": 5
-  },
-  {
-    "_id": 6,
-    "purchaseRequestDate": {
-      "$date": "2026-01-01T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "25.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 12,
-    "itemId": 6
-  },
-  {
-    "_id": 7,
-    "purchaseRequestDate": {
-      "$date": "2026-01-08T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "110.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 12,
-    "itemId": 7
-  },
-  {
-    "_id": 8,
-    "purchaseRequestDate": {
-      "$date": "2026-04-16T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "75.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 28,
-    "itemId": 8
+    "status": "ACCEPTED"
   },
   {
     "_id": 9,
+    "itemId": 9,
+    "buyerId": 2,
+    "offeredPrice": {
+      "$numberDecimal": "30.00"
+    },
     "purchaseRequestDate": {
       "$date": "2026-03-21T00:00:00Z"
     },
-    "offeredPrice": {
-      "$numberDecimal": "30.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 2,
-    "itemId": 9
-  },
-  {
-    "_id": 10,
-    "purchaseRequestDate": {
-      "$date": "2026-02-11T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "35.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 27,
-    "itemId": 10
-  },
-  {
-    "_id": 11,
-    "purchaseRequestDate": {
-      "$date": "2026-05-23T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "50.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 5,
-    "itemId": 11
-  },
-  {
-    "_id": 12,
-    "purchaseRequestDate": {
-      "$date": "2025-12-31T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "12.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 9,
-    "itemId": 12
-  },
-  {
-    "_id": 13,
-    "purchaseRequestDate": {
-      "$date": "2026-02-21T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "65.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 15,
-    "itemId": 13
-  },
-  {
-    "_id": 14,
-    "purchaseRequestDate": {
-      "$date": "2026-07-10T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "55.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 28,
-    "itemId": 14
-  },
-  {
-    "_id": 15,
-    "purchaseRequestDate": {
-      "$date": "2026-07-19T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 11,
-    "itemId": 15
-  },
-  {
-    "_id": 16,
-    "purchaseRequestDate": {
-      "$date": "2026-03-17T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "250.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 14,
-    "itemId": 16
-  },
-  {
-    "_id": 17,
-    "purchaseRequestDate": {
-      "$date": "2026-06-29T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 3,
-    "itemId": 17
+    "status": "ACCEPTED"
   },
   {
     "_id": 18,
+    "itemId": 18,
+    "buyerId": 3,
+    "offeredPrice": {
+      "$numberDecimal": "40.00"
+    },
     "purchaseRequestDate": {
       "$date": "2026-10-27T00:00:00Z"
     },
-    "offeredPrice": {
-      "$numberDecimal": "40.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 3,
-    "itemId": 18
+    "status": "ACCEPTED"
   },
   {
     "_id": 19,
-    "purchaseRequestDate": {
-      "$date": "2026-09-09T00:00:00Z"
-    },
+    "itemId": 19,
+    "buyerId": 9,
     "offeredPrice": {
       "$numberDecimal": "60.00"
     },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 9,
-    "itemId": 19
-  },
-  {
-    "_id": 20,
-    "purchaseRequestDate": {
-      "$date": "2026-10-13T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "10.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 26,
-    "itemId": 20
-  },
-  {
-    "_id": 21,
-    "purchaseRequestDate": {
-      "$date": "2026-07-23T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 4,
-    "itemId": 21
-  },
-  {
-    "_id": 22,
-    "purchaseRequestDate": {
-      "$date": "2026-02-14T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "15.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 20,
-    "itemId": 22
-  },
-  {
-    "_id": 23,
-    "purchaseRequestDate": {
-      "$date": "2026-02-07T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "55.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 22,
-    "itemId": 23
-  },
-  {
-    "_id": 24,
-    "purchaseRequestDate": {
-      "$date": "2026-07-23T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "10.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 25,
-    "itemId": 24
-  },
-  {
-    "_id": 25,
-    "purchaseRequestDate": {
-      "$date": "2026-10-17T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "30.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 20,
-    "itemId": 25
-  },
-  {
-    "_id": 26,
-    "purchaseRequestDate": {
-      "$date": "2026-10-24T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "205.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 2,
-    "itemId": 26
-  },
-  {
-    "_id": 27,
-    "purchaseRequestDate": {
-      "$date": "2026-10-26T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "8.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 5,
-    "itemId": 27
-  },
-  {
-    "_id": 28,
-    "purchaseRequestDate": {
-      "$date": "2026-10-02T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "20.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 9,
-    "itemId": 28
-  },
-  {
-    "_id": 29,
-    "purchaseRequestDate": {
-      "$date": "2026-09-20T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "15.00"
-    },
-    "message": "Can I pick it up on campus?",
-    "status": "ACCEPTED",
-    "buyerId": 13,
-    "itemId": 29
-  },
-  {
-    "_id": 30,
     "purchaseRequestDate": {
       "$date": "2026-09-09T00:00:00Z"
     },
+    "status": "ACCEPTED"
+  },
+  {
+    "_id": 20,
+    "itemId": 20,
+    "buyerId": 26,
+    "offeredPrice": {
+      "$numberDecimal": "10.00"
+    },
+    "purchaseRequestDate": {
+      "$date": "2026-10-13T00:00:00Z"
+    },
+    "status": "ACCEPTED"
+  },
+  {
+    "_id": 21,
+    "itemId": 21,
+    "buyerId": 4,
+    "offeredPrice": {
+      "$numberDecimal": "20.00"
+    },
+    "purchaseRequestDate": {
+      "$date": "2026-07-23T00:00:00Z"
+    },
+    "status": "ACCEPTED"
+  },
+  {
+    "_id": 26,
+    "itemId": 26,
+    "buyerId": 2,
+    "offeredPrice": {
+      "$numberDecimal": "205.00"
+    },
+    "purchaseRequestDate": {
+      "$date": "2026-10-24T00:00:00Z"
+    },
+    "status": "ACCEPTED"
+  },
+  {
+    "_id": 30,
+    "itemId": 30,
+    "buyerId": 2,
     "offeredPrice": {
       "$numberDecimal": "40.00"
     },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 18,
-    "itemId": 30
+    "purchaseRequestDate": {
+      "$date": "2026-09-09T00:00:00Z"
+    },
+    "status": "PENDING"
   },
   {
     "_id": 31,
-    "purchaseRequestDate": {
-      "$date": "2026-03-06T00:00:00Z"
-    },
+    "itemId": 31,
+    "buyerId": 9,
     "offeredPrice": {
       "$numberDecimal": "56.00"
     },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 21,
-    "itemId": 31
-  },
-  {
-    "_id": 32,
     "purchaseRequestDate": {
-      "$date": "2026-03-19T00:00:00Z"
+      "$date": "2026-03-06T00:00:00Z"
     },
-    "offeredPrice": {
-      "$numberDecimal": "128.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 24,
-    "itemId": 32
-  },
-  {
-    "_id": 33,
-    "purchaseRequestDate": {
-      "$date": "2026-04-01T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "76.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 27,
-    "itemId": 33
-  },
-  {
-    "_id": 34,
-    "purchaseRequestDate": {
-      "$date": "2026-04-14T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "14.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 30,
-    "itemId": 34
-  },
-  {
-    "_id": 35,
-    "purchaseRequestDate": {
-      "$date": "2026-04-27T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "18.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 3,
-    "itemId": 35
-  },
-  {
-    "_id": 36,
-    "purchaseRequestDate": {
-      "$date": "2026-05-10T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "32.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 6,
-    "itemId": 36
-  },
-  {
-    "_id": 37,
-    "purchaseRequestDate": {
-      "$date": "2026-05-23T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "6.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 10,
-    "itemId": 37
-  },
-  {
-    "_id": 38,
-    "purchaseRequestDate": {
-      "$date": "2026-06-05T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "76.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 16,
-    "itemId": 38
-  },
-  {
-    "_id": 39,
-    "purchaseRequestDate": {
-      "$date": "2026-06-18T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "0.00"
-    },
-    "message": null,
-    "status": "PENDING",
-    "buyerId": 19,
-    "itemId": 39
+    "status": "PENDING"
   },
   {
     "_id": 40,
-    "purchaseRequestDate": {
-      "$date": "2026-03-08T00:00:00Z"
-    },
+    "itemId": 31,
+    "buyerId": 22,
     "offeredPrice": {
       "$numberDecimal": "42.00"
     },
-    "message": "Would you take a lower price?",
-    "status": "REJECTED",
-    "buyerId": 25,
-    "itemId": 31
-  },
-  {
-    "_id": 41,
     "purchaseRequestDate": {
-      "$date": "2026-04-03T00:00:00Z"
+      "$date": "2026-03-08T00:00:00Z"
     },
-    "offeredPrice": {
-      "$numberDecimal": "57.00"
-    },
-    "message": "Would you take a lower price?",
-    "status": "REJECTED",
-    "buyerId": 1,
-    "itemId": 33
-  },
-  {
-    "_id": 42,
-    "purchaseRequestDate": {
-      "$date": "2026-04-29T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "13.00"
-    },
-    "message": "Would you take a lower price?",
-    "status": "REJECTED",
-    "buyerId": 7,
-    "itemId": 35
-  },
-  {
-    "_id": 43,
-    "purchaseRequestDate": {
-      "$date": "2026-05-25T00:00:00Z"
-    },
-    "offeredPrice": {
-      "$numberDecimal": "5.00"
-    },
-    "message": "Would you take a lower price?",
-    "status": "REJECTED",
-    "buyerId": 17,
-    "itemId": 37
+    "status": "REJECTED"
   }
 ]
