@@ -30,7 +30,7 @@ def write(tmp_path, text, name="q.yaml"):
 
 def test_every_committed_query_file_loads():
     files = find_query_files(QUERIES)
-    assert len(files) == 3  # E0, P1 and P4 (P2, P3, P5, P6 are open)
+    assert len(files) == 5  # E0, P1, P2, P4 and P5 (P3 and P6 are open)
     for file in files:
         query = load_query_file(file)
         assert query["pipeline"] and query["expect"]
@@ -40,7 +40,7 @@ def test_each_problem_reads_one_or_two_collections():
     for file in find_query_files(QUERIES):
         query = load_query_file(file)
         if query["id"].startswith("P"):
-            assert len(query["uses"]) == (1 if query["id"] == "P1" else 2), query["id"]
+            assert len(query["uses"]) == (1 if query["id"] in ("P1", "P2", "P3") else 2), query["id"]
 
 
 def test_valid_file_loads(tmp_path):

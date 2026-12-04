@@ -1,0 +1,23 @@
+# P2 (Eduardo Gonzalez): per seller, how many orders, completed, cancelled, and revenue from completed orders. One collection.
+id: P2
+title: Seller order report
+owner: Eduardo Gonzalez
+collection: orders
+uses: [orders]
+pipeline:
+  - $group:
+      _id: $sellerId
+      n: {$sum: 1}
+      completed: {$sum: {$cond: [{$eq: [$status, COMPLETED]}, 1, 0]}}
+      cancelled: {$sum: {$cond: [{$eq: [$status, CANCELLED]}, 1, 0]}}
+      revenue: {$sum: {$cond: [{$eq: [$status, COMPLETED]}, $agreedPrice, 0]}}
+  - $project: {_id: 0, sellerId: $_id, n: 1, completed: 1, cancelled: 1, revenue: 1}
+  - $sort: {n: -1, revenue: -1, sellerId: 1}
+expect:
+  count: 4
+  rows:
+    - {sellerId: 12, n: 3, completed: 2, revenue: "25.00"}
+    - {sellerId: 1, n: 2, completed: 1, revenue: "30.00"}
+    - {sellerId: 22, n: 1, completed: 1, revenue: "20.00"}
+    - {sellerId: 20, n: 1, completed: 0, revenue: "0"}
+  sums: {n: 7, completed: 4, cancelled: 1, revenue: "75.00"}

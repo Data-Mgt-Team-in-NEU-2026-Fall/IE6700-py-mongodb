@@ -1,0 +1,26 @@
+# P5 (Eduardo Gonzalez): per seller, items listed, items sold, listing value and account status. Two collections.
+id: P5
+title: Items per seller
+owner: Eduardo Gonzalez
+collection: items
+uses: [items, users]
+pipeline:
+  - $group:
+      _id: $sellerId
+      items: {$sum: 1}
+      sold: {$sum: {$cond: [{$eq: [$status, SOLD]}, 1, 0]}}
+      askingTotal: {$sum: $askingPrice}
+  - $lookup: {from: users, localField: _id, foreignField: _id, as: seller}      # join seller -> user
+  - $unwind: $seller
+  - $project: {_id: 0, sellerId: $_id, firstName: $seller.firstName, accountStatus: $seller.accountStatus, items: 1, sold: 1, askingTotal: 1}
+  - $sort: {items: -1, sellerId: 1}
+expect:
+  count: 6
+  rows:
+    - {sellerId: 12, firstName: Sophia, accountStatus: ACTIVE, items: 4, sold: 2, askingTotal: "140.00"}
+    - {sellerId: 1, firstName: Leo, accountStatus: ACTIVE, items: 2, sold: 1, askingTotal: "265.00"}
+    - {sellerId: 3, firstName: Liam, items: 1, sold: 0}
+    - {sellerId: 20, firstName: Ivy, items: 1, sold: 0}
+    - {sellerId: 22, firstName: Owen, items: 1, sold: 1}
+    - {sellerId: 26, firstName: Chloe, accountStatus: SUSPENDED, items: 1, sold: 0, askingTotal: "18.00"}
+  sums: {items: 10, sold: 4, askingTotal: "563.00"}
