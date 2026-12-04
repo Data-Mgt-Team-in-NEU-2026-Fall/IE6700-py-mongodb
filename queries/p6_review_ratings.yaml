@@ -1,0 +1,26 @@
+# P6 (Yuan Xia): per user who received reviews, published and flagged counts and average published rating. Two collections.
+id: P6
+title: Review ratings by account status
+owner: Yuan Xia
+collection: reviews
+uses: [reviews, users]
+pipeline:
+  - $group:
+      _id: $recipientId
+      published: {$sum: {$cond: [{$eq: [$reviewStatus, PUBLISHED]}, 1, 0]}}
+      flagged: {$sum: {$cond: [{$eq: [$reviewStatus, FLAGGED]}, 1, 0]}}
+      avgRating: {$avg: {$cond: [{$eq: [$reviewStatus, PUBLISHED]}, $rating, null]}}
+  - $lookup: {from: users, localField: _id, foreignField: _id, as: user}      # join recipient -> user
+  - $unwind: $user
+  - $project: {_id: 0, recipientId: $_id, firstName: $user.firstName, accountStatus: $user.accountStatus, published: 1, flagged: 1, avgRating: {$round: [$avgRating, 2]}}
+  - $sort: {avgRating: -1, recipientId: 1}                    # highest rated first; recipientId breaks ties
+expect:
+  count: 6
+  rows:
+    - {recipientId: 1, firstName: Leo, accountStatus: ACTIVE, published: 1, flagged: 0, avgRating: "5.00"}
+    - {recipientId: 22, firstName: Owen, accountStatus: ACTIVE, published: 1, flagged: 1, avgRating: "5.00"}
+    - {recipientId: 4, firstName: Zoe, accountStatus: ACTIVE, published: 1, flagged: 0, avgRating: "4.00"}
+    - {recipientId: 12, firstName: Sophia, accountStatus: ACTIVE, published: 1, flagged: 0, avgRating: "4.00"}
+    - {recipientId: 2, firstName: Alex, accountStatus: ACTIVE, published: 1, flagged: 0, avgRating: "3.00"}
+    - {recipientId: 26, firstName: Chloe, accountStatus: SUSPENDED, published: 1, flagged: 0, avgRating: "2.00"}
+  sums: {published: 6, flagged: 1}
