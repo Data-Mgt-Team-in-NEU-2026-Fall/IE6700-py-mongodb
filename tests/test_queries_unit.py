@@ -30,7 +30,7 @@ def write(tmp_path, text, name="q.yaml"):
 
 def test_every_committed_query_file_loads():
     files = find_query_files(QUERIES)
-    assert len(files) == 4  # E0, P1, P2 and P4 (P3, P5, P6 are open)
+    assert len(files) == 5  # E0, P1, P2, P4 and P5 (P3 and P6 are open)
     for file in files:
         query = load_query_file(file)
         assert query["pipeline"] and query["expect"]
