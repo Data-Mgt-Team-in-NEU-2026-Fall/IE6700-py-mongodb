@@ -18,11 +18,11 @@ def environ(settings):
 def test_every_query_file_passes(loaded_settings, capsys):
     assert main(["run", str(QUERIES)], environ=environ(loaded_settings)) == 0
     out = capsys.readouterr().out
-    assert "Queries: 3 passed, 0 failed." in out
+    assert "Queries: 5 passed, 0 failed." in out
     assert "FAIL" not in out
 
 
-@pytest.mark.parametrize("name", ["e0_items_per_campus", "p1_search_and_price", "p4_order_prices"])
+@pytest.mark.parametrize("name", ["e0_items_per_campus", "p1_search_and_price", "p2_seller_report", "p4_order_prices", "p5_seller_items"])
 def test_single_file_passes(name, loaded_settings, capsys):
     assert main(["run", str(QUERIES / f"{name}.yaml")], environ=environ(loaded_settings)) == 0
     assert "1 passed, 0 failed" in capsys.readouterr().out
