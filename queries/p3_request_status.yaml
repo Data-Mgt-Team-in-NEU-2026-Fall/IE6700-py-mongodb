@@ -1,0 +1,21 @@
+# P3 (Yuan Xia): per request status, how many requests, total offered and average offered price. One collection.
+id: P3
+title: Purchase request outcomes by status
+owner: Yuan Xia
+collection: purchase_requests
+uses: [purchase_requests]
+pipeline:
+  - $group:
+      _id: $status
+      n: {$sum: 1}
+      offered: {$sum: $offeredPrice}
+      avgOffered: {$avg: $offeredPrice}
+  - $project: {_id: 0, status: $_id, n: 1, offered: 1, avgOffered: {$round: [$avgOffered, 2]}}
+  - $sort: {n: -1, status: 1}                                 # most requests first; status breaks ties
+expect:
+  count: 3
+  rows:
+    - {status: ACCEPTED, n: 7, offered: "380.00", avgOffered: "54.29"}
+    - {status: PENDING, n: 2, offered: "96.00", avgOffered: "48.00"}
+    - {status: REJECTED, n: 1, offered: "42.00", avgOffered: "42.00"}
+  sums: {n: 10, offered: "518.00"}
