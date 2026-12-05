@@ -268,4 +268,4 @@ orderId    title                 asking    agreed    difference
 
 ## 4. AI Usage
 
-Claude Code (Anthropic) was used to reduce the earlier 14-collection MongoDB variant to the 5-collection data set of this milestone, to design the query-file format and the `run` command, to write the three query files and the tests, and to write the problem briefs. The team reviewed the briefs, the seed data and the results. The results in section 3 are the real output of the command against the loaded database, and the automated tests (`python -m pytest tests` and `tests/integration`) pass.
+Claude Code (Anthropic) was used to reduce the earlier 14-collection MongoDB variant to the 5-collection data set of this milestone, to design the query-file format and the `run` command, to write the tests, and to write the problem briefs. The query files (E0, P1 and P4) were written by hand by Kun Yu. The team reviewed the briefs, the seed data and the results. The results in section 3 are the real output of the command against the loaded database, and the automated tests (`python -m pytest tests` and `tests/integration`) pass.
