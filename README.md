@@ -105,13 +105,13 @@ A fresh sandbox is empty. Load the seed once with `ie6700-mongo load` (or `mongo
 The course queries are files in [queries/](queries/): each holds one MongoDB aggregation pipeline and the result it must give. `ie6700-mongo run` executes them and checks the result (see [docs/problems/](docs/problems/README.md)):
 
 ```bash
-ie6700-mongo run queries/                          # all query files (E0, P1 and P4 so far)
+ie6700-mongo run queries/                          # all query files (E0 and P1 to P6)
 ie6700-mongo run queries/p1_search_and_price.yaml  # one query
 ```
 
 - [GUIDE.md](docs/problems/GUIDE.md) explains how to write and check a query file.
 - [EXAMPLE.md](docs/problems/EXAMPLE.md) describes the worked example.
-- [docs/Submission.md](docs/Submission.md) is the course submission: cover page, implementation details, queries and results. P2, P3, P5 and P6 are open (see `docs/problems/`).
+- [docs/Submission.md](docs/Submission.md) is the course submission: cover page, implementation details, queries and results. The status of each problem is in `docs/problems/README.md`.
 
 ## Tests
 
