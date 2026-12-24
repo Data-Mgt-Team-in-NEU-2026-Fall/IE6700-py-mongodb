@@ -136,6 +136,7 @@ python -m pytest tests/integration -v   # needs the loaded sandbox or a loaded d
 - [docs/DocumentModel.md](docs/DocumentModel.md): the 5 collections and their fields.
 - [mongo/README.md](mongo/README.md): the sandbox, its ports and credentials, and the helper scripts.
 - [docs/problems/](docs/problems/README.md): the six problems, the guide and the worked example.
+- [Prompts/](Prompts/README.md): the prompts and OpenSpec records used to generate the structure. A record only; the application does not use them.
 
 ## License
 

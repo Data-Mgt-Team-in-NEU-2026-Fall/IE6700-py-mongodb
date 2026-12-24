@@ -10,6 +10,7 @@
 - `docs/`:`DocumentModel.md`(集合与字段)、`problems/`(六个问题的说明与状态表)、`Submission.md`(课程提交稿)。
 - `tests/`:单元测试在顶层;`tests/integration/` 需要已加载的数据库。
 - `docker-compose.yaml`、`Dockerfile`:MongoDB 8.0 沙箱与 app 镜像。
+- `Prompts/`:生成本应用结构时用过的提示词和 OpenSpec 记录。只是记录,应用不使用它。
 
 ## 命令
 
